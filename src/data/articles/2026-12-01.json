@@ -1,5 +1,84 @@
 [
   {
+    "id": "kkn-2026-12-01-0a13780d00c45d8d",
+    "title": "『学習科学ハンドブック　第三版』R.K.ソーヤー／編、河﨑美保、望月俊男、益川弘如、秋田喜代美、大島純／監訳",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/post_library/261123_6g",
+    "publishedAt": "2026-12-01T22:00:59.000Z",
+    "collectedAt": "2026-12-02T08:08:03.101Z",
+    "summary": "多彩なテーマを33章で解説 教育心理学、認知科学、コンピュータ科学、人類学など他領域からより良い学びを探究する｢学習科学｣。その基礎や方法論、テクノロジ、教育実践等にまつわる多彩なテーマを、研究者たちが最新研究に基づいて […]",
+    "categories": [
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-01-4df77997bed6986a",
+    "title": "学校向け生成AI指針、47都道府県教委の公式公開は9団体 文科省Ver.2.0後の版は5団体〜Uravation調査",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261202o03",
+    "publishedAt": "2026-12-01T22:00:30.000Z",
+    "collectedAt": "2026-12-02T08:08:03.101Z",
+    "summary": "生成AIの研修やコンサルティングなどを手がけるUravationは11月28日、47都道府県の教育委員会の公式サイトを対象とした、学校向け生成AI利用指針の公開状況に関する調査結果を発表した。全体の19.1%にあたる9団 […]",
+    "categories": [
+      "ICT / GIGA",
+      "政策・制度",
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-01-dc4084f643fe2f64",
+    "title": "文人茶と静岡県で活躍する煎茶流派を紹介～ふじのくに茶の都ミュージアム",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/post_travel/2661123_6c",
+    "publishedAt": "2026-12-01T22:00:28.000Z",
+    "collectedAt": "2026-12-02T08:08:03.101Z",
+    "summary": "静岡県島田市のふじのくに茶の都ミュージアムは、企画展｢文人茶と静岡県で活躍する煎茶流派｣を2027年2月15日まで開催する。 江戸時代中期、黄檗宗の僧であった売茶翁は京都各地で煎茶を提供し、一服一銭を実践。その煎茶は中国 […]",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-01-31178242d7ec093f",
+    "title": "文部科学省、「消費者教育フェスタ」を1/18に開催　AI社会の消費者教育を実践へ",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261202o02",
+    "publishedAt": "2026-12-01T22:00:14.000Z",
+    "collectedAt": "2026-12-02T08:08:03.101Z",
+    "summary": "文部科学省と公財・消費者教育支援センターは1月18日に、東京・代々木の国立オリンピック記念青少年総合センターで「消費者教育フェスタ」を開催する。 生成AIなどのデジタル技術やSNSの普及に伴い、消費者が情報を主体的に活用 […]",
+    "categories": [
+      "不登校",
+      "ICT / GIGA",
+      "政策・制度"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-01-2c3809addb877fd2",
+    "title": "ジャストシステム、LLM統合の新変換エンジン搭載「ATOK Passport」を2027年2月に提供開始",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261202o04",
+    "publishedAt": "2026-12-01T22:00:10.000Z",
+    "collectedAt": "2026-12-02T08:08:03.101Z",
+    "summary": "ジャストシステムは、日本語入力システム「ATOK Passport」にAI言語モデル（LLM）を取り入れた新変換エンジン「ATOKインテグレーションエンジン」を搭載し、2027年2月1日より提供を開始する。   […]",
+    "categories": [
+      "ICT / GIGA"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
     "id": "resemom-2026-12-01-4c36f4640cc83974",
     "title": "【小学校受験2027】立川国際中等附属小の一般枠、男女58人合格…倍率20倍",
     "sourceId": "resemom",
