@@ -1,6 +1,6 @@
 # 0090. AUTO_COLLECT_PAT を main だけに絞った environment に移し、既定ブランチ以外の run から PAT を外す
 
-- 状態: 採用(0042 のうち、PAT をリポジトリの secret に置く部分を上書き)
+- 状態: 採用(0042 のうち、PAT をリポジトリの secret に置く部分と、`Workflows` の権限を付ける部分を上書き)
 - 日付: 2026-12-03
 - 関連 PR: TBD
 - 関連 ADR: [`ADR 0042`](0042-fetch-news-token-elevation.md) / [`ADR 0044`](0044-fetch-news-pat-expiry-monitoring.md) / [`ADR 0049`](0049-recheck-nikkyo-token-elevation.md) / [`ADR 0079`](0079-split-bot-collect-and-push-jobs.md)
@@ -15,6 +15,7 @@ workflow の中で `github.ref` を検査しても防げない。検査を足す
 
 - `AUTO_COLLECT_PAT` を environment `auto-collect` の secret に置き、リポジトリの secret から消す。environment の deployment branch policy は branch 型の `main` だけにし、管理者のバイパスは外す
 - PAT を使う 3 つの job(fetch-news と recheck の publish、pat-expiry-check の check)に `environment: auto-collect` を指定する
+- 発行し直す PAT には `Workflows` の権限を付けない(`Contents` / `Pull requests` / `Issues` の Read and write と、必須の `Metadata` だけ)。publish が push するのはデータの JSON だけで、0042 が付けた理由は「将来のメンテ運用余地」だった。漏れたときに workflow を書き換えられる権限は残さない。無くても push と PR 作成が通るかは試していないので、マージ後に最初に publish が動いた回で確かめる。足りなければ PAT の権限を編集して足す
 - `scripts/__tests__/pat-environment.test.mjs` が、次を固定する
   - PAT を参照する job はすべてこの environment を持つ
   - この environment を持つ workflow は、schedule と入力なしの workflow_dispatch でしか起動しない
@@ -46,4 +47,4 @@ main 以外の ref の run は、environment を指定した版ならブラン�
 ## 検証
 
 - マージ前: environment を作った後、PR の枝を ref にして `pat-expiry-check` を起こし、ブランチの規則で job が止まることを確かめる。あわせて、読み取りの API で environment を引き、`deployment_branch_policy` と `deployment-branch-policies` の規則が branch 型の `main` 1 件であること、`can_admins_bypass` が false であることを確かめる
-- マージ後: environment の secret に `AUTO_COLLECT_PAT` があることを読み取りの API で確かめ、main で `pat-expiry-check` を起こして通ること。リポジトリの secret を消した後、main でもう一度 `pat-expiry-check` が通ることと、environment を指定していない古い版が残る枝で `pat-expiry-check` を起こしてトークンが空で落ちること。次の定時収集で、新着があった回の publish が通ること
+- マージ後: environment の secret に `AUTO_COLLECT_PAT` があることを読み取りの API で確かめ、main で `pat-expiry-check` を起こして通ること。リポジトリの secret を消した後、main でもう一度 `pat-expiry-check` が通ることと、environment を指定していない古い版が残る枝で `pat-expiry-check` を起こしてトークンが空で落ちること。次の定時収集で、新着があった回の publish が通ること(`Workflows` の権限なしで push と PR 作成が通ることの確認を兼ねる)
