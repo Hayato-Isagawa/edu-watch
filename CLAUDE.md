@@ -29,7 +29,7 @@ npm run format             # oxfmt で整形(.ts/.js/.json 等。.astro / .md / 
 npm run format:check       # 同上の差分検査(CI はこちら)
 npm run check              # Astro 型チェック
 npm run vrt                # ビジュアルリグレッションテスト(現 dist を撮影・比較。権威ある比較は CI、後述)
-npm run test:workflows     # link-check.yml の通知分岐・VRT の配線・ci-summary.yml の通知判定・digest の中身検査・収集時の重複排除(ADR 0077)・Dependabot の自動マージ判定(ADR 0078)・cf-purge のビルドの扱い・下限の完全一致を見る判定器の回帰テスト(下限つき・check:all に含む)
+npm run test:workflows     # link-check.yml の通知分岐・VRT の配線・ci-summary.yml の通知判定・digest の中身検査・収集時の重複排除(ADR 0077)・Dependabot の自動マージ判定(ADR 0078)・cf-purge のビルドの扱い・`AUTO_COLLECT_PAT` を置く environment(ADR 0090)・下限の完全一致を見る判定器の回帰テスト(下限つき・check:all に含む)
 npm run test:hooks         # .claude/hooks/ の回帰テスト(下限つき)
 ```
 
@@ -78,7 +78,7 @@ GitHub Actions が展開しないので(actions/runner#1182)、`merge: false` �
 PR のコンテンツ」で撮る配線(ADR 0068)も、**壊れても CI は緑のまま**だから — 運ぶ素材を 1 つ
 落としても、テストは走り、多くのページは通る。一番腐りやすいのは運ぶ素材の allowlist なので、
 `src/` の実ディレクトリを走査して「運ぶ・`paths` で監視する・描画に入らないと明言する」の
-三択を強制している。**テストを足したら `package.json` の下限(現在 282、実測ちょうど)も上げること。**
+三択を強制している。**テストを足したら `package.json` の下限(現在 312、実測ちょうど)も上げること。**
 
 `vrt-targets.test.mjs` も同じ口にある。VRT の撮影が**静かに減る**経路(対象を消す・ループを絞る・
 projects を削る・skip に落とす・`fullPage` を落とす・比較設定を緩める・比較ステップを撮り直しにする・
@@ -152,6 +152,15 @@ case 文が知らない終端値は以前「待つ」に落ち、2026-10-23 に 
 であること、マージキーを使っていないこと、そして workflow 全体が決まった形であること(`env` の `ZIZMOR_OFFLINE`・
 `continue-on-error`・`if`・Checkout の中身も足せない)。どれが崩れても job は緑のまま検査だけが効かなくなる。
 `uses:` は Dependabot が上げるので形だけを見る(同じ action の古い SHA への差し替えは通る)。
+
+`pat-environment.test.mjs` も同じ口。`AUTO_COLLECT_PAT` は、deployment branch policy を `main` だけにした environment
+`auto-collect` の secret に置く(ADR 0090)。`.github/workflows/` の全部の workflow に、PAT を参照する job は
+この environment を持つこと、この environment を使う workflow は schedule と入力なしの `workflow_dispatch` でしか
+起動しないこと、式の中で `secrets` を `.名前` 以外の形(添字・`toJSON(secrets)` など)で使わないこと、environment の
+名前を式で書かないこと、reusable workflow を呼ばないことを当てる。secret の参照は、パースした値の中の `${{ }}` 式と `if:` の
+値で見る(生のソースに当てると、yaml のエスケープや式の中の改行を見落とし、コメントを誤って拾う)。ブランチの規則が
+照合するのは run の ref なので、main の ref で走るイベントからこの environment を使わせないことはこのテストで持つ。
+判定が空振りしないことは書き方ごとの fixture で確かめる。
 
 共通部分の `scripts/__tests__/workflow-yaml.mjs` には、手元の yaml と GitHub の runner で読みが食い違いうる
 書き方を拾う `ambiguousYaml` もある(2026-11 に姉妹リポから写した)。拾うのは、行区切りに使われうる単独の CR・

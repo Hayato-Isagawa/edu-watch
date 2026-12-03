@@ -53,6 +53,8 @@ jobs:
   publish:
     needs: recheck
     if: needs.recheck.outputs.changed == 'true'
+    # AUTO_COLLECT_PAT は main だけに絞った environment の secret(ADR 0090)
+    environment: auto-collect
     runs-on: ubuntu-latest
     permissions:
       contents: write       # bot 用 feature ブランチへの push に必要

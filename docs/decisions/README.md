@@ -138,3 +138,4 @@ EduEvidence JP と共通の運営方針(植物モチーフブランド体系 / N
 - [0087. CI は共有せずコピーのまま、ファミリーの workflow のずれを自動で見つける](0087-detect-ci-drift-instead-of-sharing.md)
 - [0088. 本文のリンクは平常時も下線で示す(edu-evidence ADR 0049 ミラー)](0088-underline-body-links.md)
 - [0089. テーマの切替で OS と同じ色へ戻したら、OS の設定に従う状態へ戻す](0089-theme-follows-os-again.md)
+- [0090. AUTO_COLLECT_PAT を main だけに絞った environment に移し、既定ブランチ以外の run から PAT を外す](0090-move-auto-collect-pat-to-main-only-environment.md)
