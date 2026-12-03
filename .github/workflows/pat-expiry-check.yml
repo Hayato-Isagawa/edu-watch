@@ -11,6 +11,8 @@ permissions:
 
 jobs:
   check:
+    # AUTO_COLLECT_PAT は main だけに絞った environment の secret(ADR 0090)
+    environment: auto-collect
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
@@ -86,13 +88,15 @@ jobs:
           1. https://github.com/settings/personal-access-tokens/new で新しい fine-grained PAT を発行
              - Repository access: \`Hayato-Isagawa/edu-watch\` のみ
              - Permissions: \`Contents: Read and write\` / \`Pull requests: Read and write\` / \`Issues: Read and write\` / \`Metadata: Read-only\`
-          2. \`gh secret set AUTO_COLLECT_PAT -R Hayato-Isagawa/edu-watch\` で再登録
+          2. \`gh secret set AUTO_COLLECT_PAT --env auto-collect -R Hayato-Isagawa/edu-watch\` で environment \`auto-collect\` に再登録(リポジトリの secret には置かない。ADR 0090)
           3. \`gh workflow run pat-expiry-check.yml -R Hayato-Isagawa/edu-watch\` で動作確認(毎回 PAT で API を呼ぶ。\`fetch-news\` は新着が無いと PAT を使わずに緑で終わるので、確認には使えない)
-          4. 本 Issue をクローズ
+          4. 旧 PAT を https://github.com/settings/personal-access-tokens で revoke
+          5. 本 Issue をクローズ
 
           ## 関連
 
           - ADR 0044: docs/decisions/0044-fetch-news-pat-expiry-monitoring.md
+          - ADR 0090: docs/decisions/0090-move-auto-collect-pat-to-main-only-environment.md
           - workflow: .github/workflows/pat-expiry-check.yml
           EOF
           )

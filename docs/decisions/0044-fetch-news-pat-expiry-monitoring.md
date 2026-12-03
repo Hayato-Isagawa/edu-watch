@@ -1,6 +1,6 @@
 # 0044. fetch-news の PAT 失効を週次 cron で事前検知(silent fail 構造への防御)
 
-- 状態: 採用
+- 状態: 採用 / PAT の置き場所と再登録の先は [`ADR 0090`](0090-move-auto-collect-pat-to-main-only-environment.md) を参照(environment `auto-collect` の secret。本 ADR の決定は上書きしていない)
 - 日付: 2026-05-16
 - 関連 ADR: 0009(fetch-news ワークフロー PR フロー化)/ 0042(fetch-news token 切替)
 - 関連 PR: #148(本 ADR 起票 PR)
