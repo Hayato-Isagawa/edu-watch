@@ -1,5 +1,201 @@
 [
   {
+    "id": "kkn-2026-12-07-790c07272a82371f",
+    "title": "探究に“積極的な生徒“は何が違うのか―高校教員向けウェビナーを12/18に開催ー〜ベネッセ教育総研×デジハリ",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261208o03",
+    "publishedAt": "2026-12-07T22:00:21.000Z",
+    "collectedAt": "2026-12-07T23:56:10.416Z",
+    "summary": "ベネッセ教育総合研究所とデジタルハリウッドは12月18日、高校教員などを対象としたオンラインセミナーを共催する。 本セミナーでは、探究活動や総合学習に積極的な高校3年生の傾向と学校現場での実践を取り上げる。ベネッセ教育総 […]",
+    "categories": [
+      "研究・エビデンス",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-07-c5c58bdbc898b7a5",
+    "title": "小1から80代まで200人超で「第九」 横浜・市場小で13日に地域一体型コンサート",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261208o04",
+    "publishedAt": "2026-12-07T22:00:21.000Z",
+    "collectedAt": "2026-12-07T23:56:10.416Z",
+    "summary": "市民オーケストラのヨコハマベイフィルハーモニーは12月13日に、横浜市立市場小学校の体育館で「ウィンターコンサート 2026」を開催する。小学1年生を含む同校の児童約15人が、約80人のオーケストラや約150人の合唱団、 […]",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-07-cfa1f1a70a0ec3d8",
+    "title": "管理職が描く、ダメを言わないこれからの教師像…Teacher’s［Shift］",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/07/88578.html",
+    "publishedAt": "2026-12-07T10:45:02.000Z",
+    "collectedAt": "2026-12-07T23:56:10.416Z",
+    "summary": "TDXラジオは2026年11月30日と12月7日、「Teacher’s ［Shift］～新しい学びと先生の働き方改革～」のFile.295とFile.296を公開した。ゲストにつくば市立みどりの学園義務教育学校の中村めぐみ先生を迎え、管理職が描くこれからの教師像について迫る。",
+    "categories": [
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-07-94da2d29baea74e8",
+    "title": "各教科の標準授業時数示す　小3・4国語は年9コマ減　次期学習指導要領の答申案",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319242/",
+    "publishedAt": "2026-12-07T07:50:00.000Z",
+    "collectedAt": "2026-12-07T23:56:10.416Z",
+    "summary": "中央教育審議会の教育課程企画特別部会は7日、次期学習指導要領に向けた答申案を了承した。年間の標準総授業時数を維持しながら情報教育を充実させるため、小・中学校の各教科等の時数を見直す。小学校3、4年の…",
+    "categories": [
+      "ICT / GIGA",
+      "政策・制度"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-07-a77dea75ed7e8ed7",
+    "title": "【共通テスト2027】志願者向け「受験上の注意」公開…電子機器類の厳格化",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/07/88571.html",
+    "publishedAt": "2026-12-07T06:45:41.000Z",
+    "collectedAt": "2026-12-07T23:56:10.416Z",
+    "summary": "大学入試センターは2026年12月4日、2027年度（令和9年度）大学入学共通テストの「受験上の注意」や志願者向け説明動画「試験当日の注意点」などを公開した。電子機器類の取扱いが厳格化されており、確認・視聴するよう案内している。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-07-73bb7c0841b2e112",
+    "title": "中学校の半数　「コンピュータ室」廃止",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319235/",
+    "publishedAt": "2026-12-07T05:41:00.000Z",
+    "collectedAt": "2026-12-07T23:56:10.416Z",
+    "summary": "全日本中学校技術・家庭科研究会は11月、全国アンケート調査の結果を公表した。授業で使えるコンピュータを備えているコンピュータ教室がないとの回答が本年度半数を超えた。1人1台端末の活用が広がり、多目的…",
+    "categories": [
+      "ICT / GIGA",
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-07-aeb7863454d4b882",
+    "title": "第4期スポーツ基本計画策定　スポーツ庁",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319232/",
+    "publishedAt": "2026-12-07T05:39:00.000Z",
+    "collectedAt": "2026-12-07T23:56:10.416Z",
+    "summary": "スポーツ庁は4日、第4期スポーツ基本計画を策定した。期間は令和9年度からの5年間。学校教育関係では中学校の部活動の地域展開の推進などが盛り込まれている。 　学校施設や地域体育施設を活用した部活動の地…",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-07-7bf1af74215aca93",
+    "title": "【共通テスト2027】志願者数49万6,811人（確定）現役生減も既卒者増",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/07/88567.html",
+    "publishedAt": "2026-12-07T05:03:59.000Z",
+    "collectedAt": "2026-12-07T23:56:10.416Z",
+    "summary": "大学入試センターは2026年12月4日、2027年度（令和9年度）大学入学共通テストにおける志願者数を公表した。総志願者数は前年度比574人増の49万6,811人。現役生は前年度比5,793人減となったものの、既卒者が6,118人増と大幅に増加した。",
+    "categories": [
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-07-64871bdf277b2c95",
+    "title": "全日本高校eスポーツ選手権、フォートナイト・APEX各部門の優勝決定",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/07/88566.html",
+    "publishedAt": "2026-12-07T04:45:06.000Z",
+    "collectedAt": "2026-12-07T23:56:10.416Z",
+    "summary": "「第4回NASEF JAPAN全日本高校eスポーツ選手権」のオンライン全国決勝が2026年12月5日・6日に開催された。フォートナイト部門はKONAMI eスポーツ学院 銀座キャンパス「れいんきゃっと」が、エーペックスレジェンズ部門はS高等学校「トロールやめてね ft.kps」が優勝した。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-07-5f6fca9f92aecb2e",
+    "title": "【医学部受験】低学年から差がつく？ 駿台が語る合格者の共通点",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/07/88565.html",
+    "publishedAt": "2026-12-07T04:45:02.000Z",
+    "collectedAt": "2026-12-07T23:56:10.416Z",
+    "summary": "駿台予備学校が開催した「2026医学部受験生応援フェア」で、医学部専門校舎・市谷校舎責任者の重藤賢次氏が講演。低学年から意識したい学習のポイントや医学部入試の基礎知識を解説した。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-07-1d8691396c87820d",
+    "title": "令和8年度教科用図書検定調査審議会総括部会（第4回）　配付資料",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/tosho/016-5/siryo/1414759_00003.htm",
+    "publishedAt": "2026-12-07T04:00:00.000Z",
+    "collectedAt": "2026-12-07T23:56:10.416Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-07-85f24643f93f74e0",
+    "title": "トンボ1129デザインコンクール、1.5万点から入賞作を決定",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/07/88562.html",
+    "publishedAt": "2026-12-07T03:15:03.000Z",
+    "collectedAt": "2026-12-07T23:56:10.416Z",
+    "summary": "学校制服や体育着の製造・販売を手掛けるトンボは2026年11月29日、全国の中学生・高校生を対象に実施した「第17回トンボ1129デザインコンクール」の入賞作品を特設Webページで発表した。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-07-091bd3ee91db3cc9",
+    "title": "令和8年度「がん教育シンポジウム」の申込を開始しました",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/a_menu/kenko/hoken/1370005.htm",
+    "publishedAt": "2026-12-07T03:00:00.000Z",
+    "collectedAt": "2026-12-07T23:56:10.416Z",
+    "categories": [
+      "研究・エビデンス"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
     "id": "resemom-2026-12-07-767025f12e90cc45",
     "title": "K会、鳥人間コンテストと総合工学学ぶ中高生セミナー12/13",
     "sourceId": "resemom",
