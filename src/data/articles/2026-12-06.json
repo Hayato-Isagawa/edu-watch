@@ -1,5 +1,69 @@
 [
   {
+    "id": "nikkyo-2026-12-06-e886eb30550ac903",
+    "title": "パフォーマンス課題に関する単元計画・指導案など公開　京大作成の「QTAL」",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-318568/",
+    "publishedAt": "2026-12-06T23:50:00.000Z",
+    "collectedAt": "2026-12-07T02:57:34.903Z",
+    "summary": "京大研究チーム 　京都大学の松下佳代名誉教授（教育学）らの研究チームは、リポートやプレゼンテーション、グループワークなどのパフォーマンス課題を活用した授業実践事例や学習評価に関する研修資料をまとめたポ…",
+    "categories": [
+      "研究・エビデンス",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja",
+    "requiresMembership": true
+  },
+  {
+    "id": "nikkyo-2026-12-06-9e22614c8447bf00",
+    "title": "教員らの性犯罪歴確認　システムに脆弱性、稼働延期",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-318928/",
+    "publishedAt": "2026-12-06T23:50:00.000Z",
+    "collectedAt": "2026-12-07T02:57:34.903Z",
+    "summary": "こども性暴力防止法で導入する、子どもと関わる仕事に就く人の性犯罪歴を確認するシステムに脆弱性が多数発見されたことを受けてこども家庭庁は１日、新たにシステムを開発する方針を発表した。既存のシステムの改…",
+    "categories": [
+      "政策・制度",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja",
+    "requiresMembership": true
+  },
+  {
+    "id": "kkn-2026-12-06-cc4cda3091b0dd63",
+    "title": "守谷市教委、特定地域選択制度に伴うスクールバス管理システムに「Chimelee」を導入",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261207o03",
+    "publishedAt": "2026-12-06T22:00:32.000Z",
+    "collectedAt": "2026-12-07T02:57:34.903Z",
+    "summary": "「特定地域選択制度」に伴いスクールバスの運行を実施している守谷市教育委員会は、バス運行の管理システムとして、VISH開発・提供する教育機関向け連絡システム「Chimelee」を導入した。同社Webサイトでは、同市の導入事 […]",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-06-eb36daf0295367e7",
+    "title": "JST、サイエンスカンファレンス2026 受賞者を決定",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261207o02",
+    "publishedAt": "2026-12-06T22:00:16.000Z",
+    "collectedAt": "2026-12-07T02:57:34.903Z",
+    "summary": "科学技術振興機構（JST）は、サイエンスカンファレンス2026を10月24日、10月25日および11月28日の日程で開催し、文部科学大臣賞などの各賞受賞者を決定した。 次世代科学技術チャレンジプログラム（STELLAプロ […]",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
     "id": "kkn-2026-12-06-493159e8411cec9f",
     "title": "積木製作、安全体感VRトレーニングのアカデミックプラン提供開始　50分授業モデルも",
     "sourceId": "kkn",
