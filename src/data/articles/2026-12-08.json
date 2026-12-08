@@ -1,5 +1,80 @@
 [
   {
+    "id": "resemom-2026-12-08-74f0f77e58658a65",
+    "title": "都立高校生が探究成果を発表12/19、ポスター300枚展示も",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/08/88600.html",
+    "publishedAt": "2026-12-08T10:45:03.000Z",
+    "collectedAt": "2026-12-08T21:59:49.069Z",
+    "summary": "東京都教育委員会は2026年12月19日、東京都江東区の有明GYM-EXで、都立高校などの生徒が探究活動の成果を発表する「都立高校TIPSフォーラム2026」を開催する。参加費無料で、事前申込みを受け付けている。",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-08-239982ef3dcfd830",
+    "title": "【小学校受験】私立小学校フェスタ、武蔵小杉など3会場で2-3月",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/08/88598.html",
+    "publishedAt": "2026-12-08T09:45:03.000Z",
+    "collectedAt": "2026-12-08T21:59:49.069Z",
+    "summary": "私立小学校の合同相談会「私立小学校フェスタ2027」が、2027年2月23日に武蔵小杉、3月22日に有楽町、3月28日に渋谷で開催される。各校の教員に直接相談できるほか、学校選びの疑問に答える相談コーナーも設ける。参加無料、事前予約制。12月8日時点で予約受付は開始されていない。",
+    "categories": [
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-08-6af9101948b04c71",
+    "title": "「進路フェスタ」岡山12/16、大学・専門学校など約90校参加",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/08/88597.html",
+    "publishedAt": "2026-12-08T09:15:03.000Z",
+    "collectedAt": "2026-12-08T21:59:49.069Z",
+    "summary": "大学・短期大学・専門学校など約90校がブースを出展する「進路フェスタin岡山」が2026年12月16日、シゲトーアリーナ岡山で開催される。高校生や保護者、高校教員、既卒者が対象。学校別の相談のほか、適性検査、お仕事研究エリアなどを実施する。参加無料、申込不要。",
+    "categories": [
+      "研究・エビデンス",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-08-66e931abb825fb93",
+    "title": "高専GCON2026、14チームが本選へ…12/14無料配信",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/08/88596.html",
+    "publishedAt": "2026-12-08T08:45:03.000Z",
+    "collectedAt": "2026-12-08T21:59:49.069Z",
+    "summary": "国立高等専門学校機構は2026年12月7日、「第5回高専GIRLS SDGs×Technology Contest（高専GCON2026）」の本選出場14チームを発表した。本選は12月14日、大手町プレイス ホール＆カンファレンスで開催し、無料ライブ配信する。視聴の事前申込締切は12月13日。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-08-1dc4fba271038db5",
+    "title": "公立学校施設の耐震改修状況フォローアップ調査結果",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/houdou/2026/attach/1419961_00003.html",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
+    "collectedAt": "2026-12-08T21:59:49.069Z",
+    "categories": [
+      "研究・エビデンス"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
     "id": "resemom-2026-12-08-fc0dd65facc80f7f",
     "title": "大学・短大・専門学校が集結、合同進学相談会12/16大阪",
     "sourceId": "resemom",
