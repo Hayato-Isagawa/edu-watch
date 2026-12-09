@@ -1,5 +1,35 @@
 [
   {
+    "id": "kkn-2026-12-08-7baa33f3ed766c3a",
+    "title": "チエル、校内無線LAN向け端末認証対応の「Tbridge」新版を2027年2月に提供開始",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261209o01",
+    "publishedAt": "2026-12-08T22:00:55.000Z",
+    "collectedAt": "2026-12-09T06:18:24.982Z",
+    "summary": "チエルは、無線通信の可視化・安定化ソリューション「Tbridge」の最新ファームウェア「Version 7.0」を2027年2月にリリースする。新たにRADIUS認証機能に対応し、校内ネットワークのアクセス制御を強化する […]",
+    "categories": [
+      "ICT / GIGA"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-08-ca497699dd251218",
+    "title": "U-22プロコン2026最終審査結果を発表、経産大臣賞に自作スマートウォッチなど4作品",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261209o03",
+    "publishedAt": "2026-12-08T22:00:06.000Z",
+    "collectedAt": "2026-12-09T06:18:24.982Z",
+    "summary": "U-22プログラミング・コンテスト実行委員会（運営事務局：一社・ソフトウェア協会）は、11月29日に最終審査会を開催し、全国から寄せられた443作品の中から入選した16作品を審査して経済産業大臣賞をはじめとする各賞を決定 […]",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
     "id": "resemom-2026-12-08-74f0f77e58658a65",
     "title": "都立高校生が探究成果を発表12/19、ポスター300枚展示も",
     "sourceId": "resemom",
