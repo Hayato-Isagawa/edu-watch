@@ -1,5 +1,66 @@
 [
   {
+    "id": "kkn-2026-12-09-ca9206154794ca4b",
+    "title": "ジンジブ、2028年卒高校生向け職業体験と教員・企業交流会を1〜2月に全国24会場で開催",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261210o02",
+    "publishedAt": "2026-12-09T22:00:23.000Z",
+    "collectedAt": "2026-12-10T01:00:44.016Z",
+    "summary": "高校生の就職支援を手がけるジンジブ（大阪市）は、2027年1月19日から2月19日にかけて、高校生向けの職業体験イベント「おしごとフェア」および高校教員と企業の情報交流会「先生Fes」を全国計24会場で開催する。参加費は […]",
+    "categories": [
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-09-c029124350204d58",
+    "title": "「英語で英語の教え方を学ぶ」小中高教員対象の6か月間無償オンライン英語研修を募集開始〜QQEnglish",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261210o03",
+    "publishedAt": "2026-12-09T22:00:14.000Z",
+    "collectedAt": "2026-12-10T01:00:44.016Z",
+    "summary": "オンライン英会話およびセブ島留学サービスを展開するQQ Englishは12月6日、小・中・高校で英語を教える現職教員を対象とした無償研修プロジェクト「English for Teachers Project」の冬期参加 […]",
+    "categories": [
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-09-0296d9d76241dbc3",
+    "title": "勤務時間の過少申告、約4割が経験　日教組調査",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319314/",
+    "publishedAt": "2026-12-09T07:17:00.000Z",
+    "collectedAt": "2026-12-10T01:00:44.016Z",
+    "summary": "日本教職員組合が9日発表した調査結果で、休日勤務や持ち帰り業務を含む教員の1週間の労働時間は平均58時間59分で、平成30年の調査開始以来、最も短くなった。一方、この1年間で勤務時間を実際より短く記…",
+    "categories": [
+      "研究・エビデンス",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-09-42e06a4602467c20",
+    "title": "都立校4校に防犯カメラ設置へ",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319309/",
+    "publishedAt": "2026-12-09T07:16:00.000Z",
+    "collectedAt": "2026-12-10T01:00:44.016Z",
+    "summary": "東京都教委は、教員による性暴力を防止するため、都立学校への防犯カメラの設置を始める。8日の都議会代表質問で、坂本雅彦教育長が答えた。 　25日のこども性暴力防止法施行に当たって、児童・生徒の安全を確…",
+    "categories": [
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
     "id": "resemom-2026-12-09-ddd9ebfa2c2c045f",
     "title": "全国高校生フォーラム表彰校決定、高槻高が文部科学大臣賞",
     "sourceId": "resemom",
@@ -86,6 +147,21 @@
       "研究・エビデンス"
     ],
     "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-09-3e0913b750549ce8",
+    "title": "文部科学省初等中等教育局　非常勤職員（期間業務職員）採用のお知らせ（令和9年2月1日採用）",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/saiyou/hijyoukin/1422427_00027.html",
+    "publishedAt": "2026-12-09T01:29:00.000Z",
+    "collectedAt": "2026-12-10T01:00:44.016Z",
+    "categories": [
+      "政策・制度",
+      "教員・働き方"
+    ],
+    "layer": 1,
     "language": "ja"
   }
 ]
