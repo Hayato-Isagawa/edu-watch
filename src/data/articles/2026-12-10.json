@@ -1,5 +1,81 @@
 [
   {
+    "id": "resemom-2026-12-10-667fdf85d6cae8b0",
+    "title": "中学受験に「英検」は必要？英語資格入試、専門家3人のアドバイス",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/10/88629.html",
+    "publishedAt": "2026-12-10T07:45:03.000Z",
+    "collectedAt": "2026-12-10T10:06:00.377Z",
+    "summary": "中学入試で英検などの英語資格を活用できる学校が増えている。英検を受けさせておくべきか、4教科の勉強とどう両立させるか。悩む保護者に向けて、専門家3人がアドバイスする。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-10-7bc17b902bbde6b4",
+    "title": "認定日本語教育機関の認定申請等の手引きを更新しました",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/a_menu/nihongo_kyoiku/1246441_00009.html",
+    "publishedAt": "2026-12-10T05:00:00.000Z",
+    "collectedAt": "2026-12-10T10:06:00.377Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-10-010324f21c32b92f",
+    "title": "「がん教育」の実施、公立校の14・9％にとどまる",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319329/",
+    "publishedAt": "2026-12-10T04:04:00.000Z",
+    "collectedAt": "2026-12-10T10:06:00.377Z",
+    "summary": "文科省は、「がん教育」の実施状況調査の結果を公表した。令和7年度に外部講師を活用したがん教育を実施した公立学校は約15％にとどまり、前回の令和5年度調査からは約2ポイント上昇したがほぼ横ばいだった。…",
+    "categories": [
+      "政策・制度",
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-10-a033dfa5661589c5",
+    "title": "法令違反の通信制高校、実名公表へ　教員配置を厳格化　文科省指針案",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319323/",
+    "publishedAt": "2026-12-10T01:28:00.000Z",
+    "collectedAt": "2026-12-10T10:06:00.377Z",
+    "summary": "文科省は9日、通信制高校の適正な教育活動や学校運営を確保するための基本指針案を検討会議に示した。広域通信制高校で重大な法令違反が確認された場合、学校名などを公表することを盛り込んだ。教員の配置基準の…",
+    "categories": [
+      "政策・制度",
+      "研究・エビデンス",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-10-d72b823b06ad1484",
+    "title": "「学校給食衛生管理基準」の在り方に関する有識者会議(第7回)配布資料",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/205/giji_list/mext_00011.html",
+    "publishedAt": "2026-12-10T01:00:00.000Z",
+    "collectedAt": "2026-12-10T10:06:00.377Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
     "id": "resemom-2026-12-10-5483fc36b3ddd990",
     "title": "立教大、就職率97.5％…就職先1位ANA【大学就職先2026】",
     "sourceId": "resemom",
@@ -12,6 +88,21 @@
       "研究・エビデンス"
     ],
     "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nier-2026-12-10-6392d4acf17cb1d3",
+    "title": "公教育データ・プラットフォームに「教科調査問題アーカイブの使い方と活用例」を掲載しました。",
+    "sourceId": "nier",
+    "sourceName": "国立教育政策研究所",
+    "sourceUrl": "https://www.nier.go.jp/edsc/edp/index.html",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "collectedAt": "2026-12-10T10:06:00.377Z",
+    "summary": "研究・事業活動",
+    "categories": [
+      "研究・エビデンス"
+    ],
+    "layer": 1,
     "language": "ja"
   }
 ]
