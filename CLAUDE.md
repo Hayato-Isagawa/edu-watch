@@ -16,7 +16,7 @@
 
 ## 環境
 
-Node.js は `.tool-versions` で固定(`nodejs 26.13.1`)。[mise](https://mise.jdx.dev/) 前提。
+Node.js は `.tool-versions` で固定(`nodejs 26.15.0`)。[mise](https://mise.jdx.dev/) 前提。
 
 ```bash
 mise install               # Node 26 を導入
