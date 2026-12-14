@@ -1,5 +1,109 @@
 [
   {
+    "id": "resemom-2026-12-14-5ae63e5cb7ba8a22",
+    "title": "法政大、就職率92.2％…1位は東京都庁【大学就職先2026】",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/14/88670.html",
+    "publishedAt": "2026-12-14T09:15:03.000Z",
+    "collectedAt": "2026-12-14T09:47:13.979Z",
+    "summary": "法政大学が公表した就職・進学データ2025年度卒業者の進路状況によると、卒業生6,471人のうち就職者5,378人で、就職率は92.2％。就職希望者から一時的な仕事に就いた者と進路未定者を除いて算出した就職希望者決定率は97.9％だった。就職先は東京都庁、レバレジーズ、りそな銀行、アクセンチュアなどが上位に続いた。",
+    "categories": [
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-14-6c78d32b5e333d04",
+    "title": "【小学校受験2028】有名私立小学校合同相談会5/9、統一模試も",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/14/88667.html",
+    "publishedAt": "2026-12-14T08:15:03.000Z",
+    "collectedAt": "2026-12-14T09:47:13.979Z",
+    "summary": "みつめる21による「有名私立小学校合同相談会」が2027年5月9日に開催される。第3回小学受験統一模試をTKPガーデンシティ渋谷会場で受験する年長児と保護者のみ参加可。行動観察特別講座（午後実施）も同時開催する。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-14-f9fa336cbe08baac",
+    "title": "長野県教員採用試験、公認心理師に5点加点",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319567/",
+    "publishedAt": "2026-12-14T06:38:00.000Z",
+    "collectedAt": "2026-12-14T09:47:13.979Z",
+    "summary": "長野県教委は来年度実施の教員採用試験から、小学校、中学校、特別支援学校の区分で受験する人で、公認心理師や臨床心理士の資格保有者に5点を加点する。心理分野に専門性を持ち、教育相談や生徒指導、特別支援教…",
+    "categories": [
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-14-d252879c64d8b72f",
+    "title": "令和8年度教科用図書検定調査審議会総括部会（第5回）の開催について",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/tosho/016-5/kaisai/1414759_00005.htm",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "collectedAt": "2026-12-14T09:47:13.979Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-14-15678bf8caf73bfe",
+    "title": "山口県教員採用試験、理学療法士など経験者特別選考",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319559/",
+    "publishedAt": "2026-12-14T04:35:00.000Z",
+    "collectedAt": "2026-12-14T09:47:13.979Z",
+    "summary": "山口県教委は来年度実施の教員採用試験から、「医療・リハビリテーション専門職特別選考」を始める。合格者に特別支援学校自立活動教諭の特別免許状を授与することが前提の選考枠で、理学療法士、作業療法士、言語…",
+    "categories": [
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-14-8ce0655783d0abf8",
+    "title": "新潟県庁で高校生250人、探究・STEAMイベント12/26",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/14/88660.html",
+    "publishedAt": "2026-12-14T04:15:02.000Z",
+    "collectedAt": "2026-12-14T09:47:13.979Z",
+    "summary": "新潟県教育委員会とLX DESIGNは2026年12月26日、新潟県庁で高校生向け探究・STEAMイベント「NIIGATA STEAM GATE」を開催する。中島さち子氏の基調講演や、探究学習の成果発表、音楽・デザイン・データサイエンスに関する3つの体験講座を実施する。参加費無料。",
+    "categories": [
+      "ICT / GIGA",
+      "政策・制度"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-14-be80c09df89e228b",
+    "title": "「学校給食衛生管理基準」の在り方に関する有識者会議（第6回）議事録",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/205/gijiroku/mext_00007.html",
+    "publishedAt": "2026-12-14T03:00:00.000Z",
+    "collectedAt": "2026-12-14T09:47:13.979Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
     "id": "resemom-2026-12-14-dc66552444db3051",
     "title": "早大研究者が語る「ゲームをつくる側になる価値」 ロブロックス親子体験で見えた学びとの接点",
     "sourceId": "resemom",
