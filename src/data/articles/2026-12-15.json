@@ -1,5 +1,92 @@
 [
   {
+    "id": "oecd-2026-12-15-f2eb594b8b9014da",
+    "title": "Beyond the test: How PISA-C builds the Caribbean’s capacity to measure learning",
+    "sourceId": "oecd",
+    "sourceName": "OECD Education and Skills Today",
+    "sourceUrl": "https://oecdedutoday.com/beyond-the-test-how-pisa-c-builds-the-caribbeans-capacity-to-measure-learning/",
+    "publishedAt": "2026-12-15T12:23:25.000Z",
+    "collectedAt": "2026-12-15T15:53:40.185Z",
+    "summary": "By Lucia Dellagnelo, OECD Deputy Director for Education and Skills and Mercedes Mateo, Division Chief of Education at the Inter-American …",
+    "categories": [
+      "国際・海外"
+    ],
+    "layer": 1,
+    "language": "en"
+  },
+  {
+    "id": "resemom-2026-12-15-993c595aca390dbb",
+    "title": "中央大、就職決定率97.2％…1位東京都庁【大学就職先2026】",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/15/88687.html",
+    "publishedAt": "2026-12-15T09:15:03.000Z",
+    "collectedAt": "2026-12-15T15:53:40.185Z",
+    "summary": "中央大学が公表した2025年度卒業者の進路状況によると、卒業者6,480人のうち就職希望者は5,206人で、就職決定率97.2％だった。就職先は東京都庁、みずほフィナンシャルグループ、りそなグループ、アクセンチュア、国税庁国税局、日本電気（NEC）などが上位に続いた。",
+    "categories": [
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-15-4c156d7499448713",
+    "title": "おたふくかぜワクチン定期接種化へ、2027年4月開始案",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/15/88686.html",
+    "publishedAt": "2026-12-15T08:45:02.000Z",
+    "collectedAt": "2026-12-15T15:53:40.185Z",
+    "summary": "厚生労働省は2026年12月14日、予防接種基本方針部会で、おたふくかぜワクチンの定期接種を2027年4月1日に開始する案を示した。1歳と小学校就学前の1年間を接種対象とし、接種機会を補うキャッチアップ接種に関する案も盛り込んだ。制度化されれば、対象者は原則公費負担で接種を受けられるようになる。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-15-053395152b70d77f",
+    "title": "キャリア教育に関する文部科学大臣表彰の受賞校等を決定しました～「第19回キャリア教育優良教育委員会、学校及びPTA団体等文部科学大臣表彰」～",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/a_menu/shotou/career/detail/mext_00027.html",
+    "publishedAt": "2026-12-15T08:00:00.000Z",
+    "collectedAt": "2026-12-15T15:53:40.185Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-15-80198ffb8d5b3e69",
+    "title": "文部科学省・経済産業省共同による「第15回キャリア教育推進連携表彰」の受賞団体を決定しました",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/a_menu/shotou/career/detail/mext_00026.html",
+    "publishedAt": "2026-12-15T08:00:00.000Z",
+    "collectedAt": "2026-12-15T15:53:40.185Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-15-992371de1ca648d7",
+    "title": "「令和8年度キャリア教育推進連携シンポジウム」を開催します",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/a_menu/shotou/career/detail/mext_00025.html",
+    "publishedAt": "2026-12-15T08:00:00.000Z",
+    "collectedAt": "2026-12-15T15:53:40.185Z",
+    "categories": [
+      "研究・エビデンス"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
     "id": "nikkyo-2026-12-15-6eb77f9e82765f0a",
     "title": "文科省の高専検討会が報告まとめ",
     "sourceId": "nikkyo",
