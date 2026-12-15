@@ -197,7 +197,8 @@
       "不登校"
     ],
     "layer": 2,
-    "language": "ja"
+    "language": "ja",
+    "requiresMembership": true
   },
   {
     "id": "resemom-2026-12-02-28468e4de4c2964b",
