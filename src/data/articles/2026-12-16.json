@@ -1,5 +1,63 @@
 [
   {
+    "id": "mext-2026-12-16-cf49c982d1b50c86",
+    "title": "学校基本調査　令和8年度結果の概要",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/toukei/chousa01/kihon/kekka/k_detail/2026_00001.htm",
+    "publishedAt": "2026-12-16T08:00:00.000Z",
+    "collectedAt": "2026-12-16T09:40:41.954Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-16-acfa44b4bcafb64d",
+    "title": "教員志望学生、ミュージカルで表現力",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319595/",
+    "publishedAt": "2026-12-16T06:55:00.000Z",
+    "collectedAt": "2026-12-16T09:40:41.954Z",
+    "summary": "東京理科大学で16日、教員志望の学生を対象に、ミュージカルを題材として表現力などを高める講座が行われた。学生たちは歌や演技を交えて作品の一場面を披露した。教員としてのパフォーマンス力を磨いてもらおう…",
+    "categories": [
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-16-4858a108f9b0fb4f",
+    "title": "小学生、今年印象に残ったニュース「熊本地震」1位　ベネッセ調査",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319592/",
+    "publishedAt": "2026-12-16T06:27:00.000Z",
+    "collectedAt": "2026-12-16T09:40:41.954Z",
+    "summary": "ベネッセは8日、小学生を対象に、今年印象に残ったニュースなどを尋ねた調査結果を公表した。1万3310人の小学生が回答。最も印象に残ったニュースは「熊本地震・地震」だった。調査期間は11月6～20日。…",
+    "categories": [
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "chukyo-2026-12-16-abd9f1f44102bcea",
+    "title": "中央教育審議会（第146回）の開催について",
+    "sourceId": "chukyo",
+    "sourceName": "中央教育審議会",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/kaisai/1415012_00037.html",
+    "publishedAt": "2026-12-16T05:00:00.000Z",
+    "collectedAt": "2026-12-16T09:40:41.954Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
     "id": "resemom-2026-12-16-e754e5fae1f02f99",
     "title": "あすなろ学院、冬休みの特別イベント12/20…小中学生無料",
     "sourceId": "resemom",
