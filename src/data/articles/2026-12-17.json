@@ -1,5 +1,111 @@
 [
   {
+    "id": "oecd-2026-12-17-ae48c2d686e0c3ea",
+    "title": "The school belonging paradox: lessons from Poland’s PISA results",
+    "sourceId": "oecd",
+    "sourceName": "OECD Education and Skills Today",
+    "sourceUrl": "https://oecdedutoday.com/the-school-belonging-paradox-lessons-from-polands-pisa-results/",
+    "publishedAt": "2026-12-17T14:24:34.000Z",
+    "collectedAt": "2026-12-17T16:46:19.635Z",
+    "summary": "By Piotr Mikiewicz, Associate Professor and Head of the Research Team for Sociology of Education and Education Policy, DSW Ideis …",
+    "categories": [
+      "国際・海外"
+    ],
+    "layer": 1,
+    "language": "en"
+  },
+  {
+    "id": "resemom-2026-12-17-b2d9c87a4cdd619e",
+    "title": "端末の発煙・破損を防ぐ、児童生徒・家庭向けチラシ作成…文科省",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/17/88713.html",
+    "publishedAt": "2026-12-17T08:15:03.000Z",
+    "collectedAt": "2026-12-17T16:46:19.635Z",
+    "summary": "文部科学省は、製品評価技術基盤機構（NITE）と協力し、1人1台端末の安全な使用に関する周知啓発用チラシを作成した。児童生徒向けと家庭向けの2種類を用意。2026年12月16日配信の「GIGA StuDXメールマガジン」で紹介し、学校や家庭で端末を適切に取り扱うよう呼びかけている。",
+    "categories": [
+      "ICT / GIGA",
+      "政策・制度"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-17-247313b1aa82f842",
+    "title": "「情報の領域」「情報・技術科」各教科から関連内容を集約、教科特有の内容は減少せず",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319603/",
+    "publishedAt": "2026-12-17T06:09:00.000Z",
+    "collectedAt": "2026-12-17T16:46:19.635Z",
+    "summary": "次期学習指導要領では、情報教育を充実させるために国語や算数・数学の時数が減る―。端末の活用方法やプログラミングなどを含めた情報関係の内容を新しく設ける「情報の領域」や情報・技術に集約し、各教科では教…",
+    "categories": [
+      "ICT / GIGA",
+      "政策・制度"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-17-abe34e70fdfb75d9",
+    "title": "病気療養中の児童・生徒への遠隔教育事例掲載　文科省がハンドブック",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319600/",
+    "publishedAt": "2026-12-17T06:06:00.000Z",
+    "collectedAt": "2026-12-17T16:46:19.635Z",
+    "summary": "文科省は、病気療養中の児童・生徒に対して学校から病院や自宅への遠隔教育を実施する際の留意点などをまとめたハンドブックを作成し、ホームページ上で公表している。学校と教育委員会が連携し、支援体制を構築す…",
+    "categories": [
+      "政策・制度",
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "chukyo-2026-12-17-1f76e3cc241aac61",
+    "title": "中央教育審議会大学分科会（第195回）を開催します",
+    "sourceId": "chukyo",
+    "sourceName": "中央教育審議会",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo4/kaisai/1422340_00065.html",
+    "publishedAt": "2026-12-17T05:00:00.000Z",
+    "collectedAt": "2026-12-17T16:46:19.635Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "chukyo-2026-12-17-e51bf740350918a6",
+    "title": "中央教育審議会教育振興基本計画部会（第3回）の開催について",
+    "sourceId": "chukyo",
+    "sourceName": "中央教育審議会",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo18/kaisai/mext_00003.html",
+    "publishedAt": "2026-12-17T05:00:00.000Z",
+    "collectedAt": "2026-12-17T16:46:19.635Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-17-8df9338f3658f3cc",
+    "title": "「神戸に移住してでも通わせたい」保護者が英国名門校NLCS Kobeを選んだ理由",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/17/88708.html",
+    "publishedAt": "2026-12-17T04:15:03.000Z",
+    "collectedAt": "2026-12-17T16:46:19.635Z",
+    "summary": "朝早く起きて「早く学校に行きたい」と言う子供たち。「先生は宝物」と口を揃える保護者たち。イギリス本校は卒業生の4割が世界トップ20大へ進学する英国名門NLCSの神戸校の魅力を、教育移住した家族を含む保護者インタビューで紐解く。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
     "id": "resemom-2026-12-17-c6c2709fd76010e8",
     "title": "慶應合格、そして高校生起業。HR高等学院が示す「高校選びの第3の選択肢」",
     "sourceId": "resemom",
