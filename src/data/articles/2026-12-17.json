@@ -1,5 +1,68 @@
 [
   {
+    "id": "kkn-2026-12-17-6dc11f272f279d70",
+    "title": "桐原書店と金沢大学、AI英語ライティング支援サービスを活用したカリキュラム開発で共同研究を開始",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261218o04",
+    "publishedAt": "2026-12-17T22:00:51.000Z",
+    "collectedAt": "2026-12-18T01:07:54.805Z",
+    "summary": "学研ホールディングスのグループ会社である桐原書店は12月14日、金沢大学と英語ライティング支援サービス「桐原AIライティング」を活用した英語カリキュラムの開発に関する共同研究の契約を2026年9月に締結したと発表。取り組 […]",
+    "categories": [
+      "ICT / GIGA",
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-17-7fe8de2f7c08141b",
+    "title": "摂津市×大阪学院大学、教職員の研修や大学生の参画を通じて教育連携　小学校で連携授業も実施",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261218o02",
+    "publishedAt": "2026-12-17T22:00:23.000Z",
+    "collectedAt": "2026-12-18T01:07:54.805Z",
+    "summary": "摂津市教育委員会（大阪府）は10月に大阪学院大学と連携協定を締結。双方が持つ人的・知的資源を活用し、地域と大学が一体となって教育連携を推進している。具体的な取り組みとして、市内の認定こども園や小中学校の教職員研修を推進す […]",
+    "categories": [
+      "政策・制度",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-17-d4cbfa6d455166c6",
+    "title": "Urth、N-E.X.T.ハイスクール構想向けメタバース活用資料を無料公開",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261218o03",
+    "publishedAt": "2026-12-17T22:00:13.000Z",
+    "collectedAt": "2026-12-18T01:07:54.805Z",
+    "summary": "Urthは12月14日、メタバースサービス「metatell（メタテル）」の資料「N-E.X.T.ハイスクール構想 × メタバース活用のご提案」を無料公開した。文部科学省が2026年2月に公表した高校教育改革の基本方針「 […]",
+    "categories": [
+      "政策・制度",
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-17-f8e4a7734b73ac77",
+    "title": "「ヨンデミーの本棚」を公立図書館に初導入～足立区立中央図書館",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/post_library/261214_7b",
+    "publishedAt": "2026-12-17T22:00:00.000Z",
+    "collectedAt": "2026-12-18T01:07:54.805Z",
+    "summary": "学年や年齢だけを目安にするのではなく、子供自身の読む力に合った本、そして興味を広げてくれる本に、身近な地域の図書館で出会える──。足立区立中央図書館（東京都）2階に12月1日、｢ヨンデミーレベル｣順に並べた｢ヨンデミーの […]",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
     "id": "oecd-2026-12-17-ae48c2d686e0c3ea",
     "title": "The school belonging paradox: lessons from Poland’s PISA results",
     "sourceId": "oecd",
