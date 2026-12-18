@@ -1,5 +1,156 @@
 [
   {
+    "id": "resemom-2026-12-18-86cd48452ca07cfa",
+    "title": "インフルエンザ8週ぶり減少、学校等の閉鎖2,960施設に増加",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/18/88731.html",
+    "publishedAt": "2026-12-18T10:15:02.000Z",
+    "collectedAt": "2026-12-18T16:25:37.521Z",
+    "summary": "厚生労働省は2026年12月18日、第50週（12月7日～12月13日）のインフルエンザ発生状況を発表した。全国の定点あたり報告数は22.41人で、前週の22.63人から0.22人減少。都道府県別では長野県が45.10人で最多となった。学校などの休業施設数は2,960施設で、前週より増加した。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-18-80f89f2b2f28f070",
+    "title": "ナイスステップな研究者2026、10人選定…最年少30歳",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/18/88727.html",
+    "publishedAt": "2026-12-18T07:45:02.000Z",
+    "collectedAt": "2026-12-18T16:25:37.521Z",
+    "summary": "文部科学省科学技術・学術政策研究所（NISTEP）は2026年12月18日、「ナイスステップな研究者2026」として、AIや量子、防災、生命科学など幅広い分野の研究者10人を選定した。最年少は30歳だった。",
+    "categories": [
+      "ICT / GIGA",
+      "政策・制度",
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-18-ffdfaf098e28bfe4",
+    "title": "文部科学省国立教育政策研究所非常勤職員（期間業務職員）採用のお知らせ（令和9年4月1日採用予定）",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/saiyou/hijyoukin/1421780_00222.html",
+    "publishedAt": "2026-12-18T06:00:00.000Z",
+    "collectedAt": "2026-12-18T16:25:37.521Z",
+    "categories": [
+      "政策・制度",
+      "研究・エビデンス",
+      "教員・働き方"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-18-aa0e4bc78c5b45a5",
+    "title": "学校安全の推進に関する有識者会議（令和8年度）（第3回）の開催について",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/047/kaisai/mext_00023.html",
+    "publishedAt": "2026-12-18T05:00:00.000Z",
+    "collectedAt": "2026-12-18T16:25:37.521Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-18-d288f9e099ce9c62",
+    "title": "令和8年度日本語教員試験実施結果について",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/houdou/2026/mext_00013.html",
+    "publishedAt": "2026-12-18T05:00:00.000Z",
+    "collectedAt": "2026-12-18T16:25:37.521Z",
+    "categories": [
+      "教員・働き方"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-18-c85d7aa8bc59cf77",
+    "title": "令和8年度社会教育功労者表彰、第79回優良公民館表彰、令和8年度優良PTA文部科学大臣表彰（小学校、中学校、義務教育学校、特別支援学校、 私立幼稚園・認定こども園PTA）及び令和8年度「コミュニティ・スクールと地域学校協働活動の一体的推進」に係る文部科学大臣表彰の被表彰取組等についてお知らせします",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/houdou/mext_01709.html",
+    "publishedAt": "2026-12-18T05:00:00.000Z",
+    "collectedAt": "2026-12-18T16:25:37.521Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-18-5ebce705e1883ebf",
+    "title": "都教委が高校改革構想の中間まとめを公表",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319614/",
+    "publishedAt": "2026-12-18T04:38:00.000Z",
+    "collectedAt": "2026-12-18T16:25:37.521Z",
+    "summary": "東京都教委は17日、都立高校改革構想の中間まとめを公表した。入試での応募倍率が低下傾向にある中、AIやグローバル化に対応した教育の推進、多様な生徒への支援充実などの魅力向上策を盛り込んだ。来年度中に…",
+    "categories": [
+      "ICT / GIGA",
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-18-57d2aa059ba72012",
+    "title": "理系大生へ年48万円給付、落合陽一氏ら理事に…新財団設立",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/18/88723.html",
+    "publishedAt": "2026-12-18T04:15:03.000Z",
+    "collectedAt": "2026-12-18T16:25:37.521Z",
+    "summary": "ユーソナー代表取締役会長の福富七海氏は2026年9月10日、私財を投じてユーソナー教育財団を設立したと12月15日に発表した。経済的な理由により学費の支弁が困難な理工系大学生を対象に、返還義務のない給付型奨学金（年額48万円を予定）を支給する事業を2027年春より開始する。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-18-008f8922a5a2aa93",
+    "title": "旺文社「英検カコモン」過去問追加、AI採点11万件突破",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/18/88721.html",
+    "publishedAt": "2026-12-18T03:15:04.000Z",
+    "collectedAt": "2026-12-18T16:25:37.521Z",
+    "summary": "旺文社は2026年12月17日、実用英語技能検定（英検）の過去問を学習できるWebサービス「受験生のための英検カコモン」に2025年度第3回の過去問を搭載したと発表した。12月24日午後11時59分まで、6か月プランと12か月プランが45%引きとなる「冬割キャンペーン」を実施している。",
+    "categories": [
+      "ICT / GIGA"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-18-620bc2580ba03bfe",
+    "title": "海士町の地域みらい高校設立を支援、山陰合同銀行ら3者協定",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/18/88719.html",
+    "publishedAt": "2026-12-18T02:15:03.000Z",
+    "collectedAt": "2026-12-18T16:25:37.521Z",
+    "summary": "山陰合同銀行、海士町、地域・教育魅力化プラットフォームは2026年11月30日、「次世代人材の育成及び教育を起点とした地域共創に関する包括連携協定」を締結した。銀行員1名が海士町に常駐し、現在認可申請中の「海士町立地域みらい高等学校」の設立・運営などを支援する。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
     "id": "resemom-2026-12-18-7cbdf5e8060c4002",
     "title": "駒澤大、就職率98.3％…5学科で100％【大学就職先2026】",
     "sourceId": "resemom",
@@ -28,6 +179,21 @@
       "教員・働き方"
     ],
     "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nier-2026-12-18-536226b86ac56b95",
+    "title": "国立教育政策研究所 令和８年度公開シンポジウム「子供の学びを支える教育データ利活用～現場に役立つ教育データサイエンスを目指して～」の資料を掲載しました。",
+    "sourceId": "nier",
+    "sourceName": "国立教育政策研究所",
+    "sourceUrl": "https://www.nier.go.jp/06_jigyou/symposium/sympo_r08_02/index.html",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "collectedAt": "2026-12-18T16:25:37.521Z",
+    "summary": "イベント",
+    "categories": [
+      "研究・エビデンス"
+    ],
+    "layer": 1,
     "language": "ja"
   }
 ]
