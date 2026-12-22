@@ -1,5 +1,52 @@
 [
   {
+    "id": "kkn-2026-12-21-2b9086dc578dccb6",
+    "title": "国際バカロレア、日本のIB生763人にDPおよびCPの成績を開示",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261222o02",
+    "publishedAt": "2026-12-21T22:00:50.000Z",
+    "collectedAt": "2026-12-22T02:58:08.856Z",
+    "summary": "国際バカロレア（IB）は12月17日、2026年11月試験セッションのディプロマプログラム（DP）およびキャリア関連プログラム（CP）の成績を開示した。 ■日本国内のDP/CP修了者は前年比7.6%増 世界全体では2万3 […]",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-21-ede9b3bcde162c6c",
+    "title": "教科書の形態、88.9%が「最終判断は学校・教育委員会」を希望〜Libryが高校教員323人に調査",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261222o04",
+    "publishedAt": "2026-12-21T22:00:43.000Z",
+    "collectedAt": "2026-12-22T02:58:08.856Z",
+    "summary": "Libryは12月17日、文部科学省が10月22日に示した「デジタルな形態を含む教科書の発行・採択等に関する指針」素案に関する教員アンケートの結果を公表した。回答を得た高校教員323人（290校）のうち、教科書の形態の最 […]",
+    "categories": [
+      "政策・制度",
+      "研究・エビデンス",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-21-723f39220eeeb616",
+    "title": "Google、学校や保護者にAI製品の管理機能を提供へ",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261222o03",
+    "publishedAt": "2026-12-21T22:00:04.000Z",
+    "collectedAt": "2026-12-22T02:58:08.856Z",
+    "summary": "米Googleは12月16日、教育関係者や保護者、政策立案者からの要望および連邦取引委員会（FTC）との合意に基づき、生徒向けのAI製品に対する管理権限を学校と家庭に提供すると発表した。   ■検索機能の制限オ […]",
+    "categories": [
+      "ICT / GIGA"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
     "id": "resemom-2026-12-21-26d0d73a81fbe395",
     "title": "【小学校受験2027】伸芽会、名門私立小の入試分析動画を公開",
     "sourceId": "resemom",
