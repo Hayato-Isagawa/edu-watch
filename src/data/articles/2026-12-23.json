@@ -1,5 +1,190 @@
 [
   {
+    "id": "resemom-2026-12-23-c9941a894cfccfad",
+    "title": "探究フェス2026沖縄12/26-27…ロボットやScratchゲーム体験も",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/23/88783.html",
+    "publishedAt": "2026-12-23T09:45:02.000Z",
+    "collectedAt": "2026-12-23T17:28:49.023Z",
+    "summary": "未来創生STREAM教育総合研究所は2026年12月26日・27日、沖縄県宜野湾市の沖縄コンベンションセンターで「探究フェス2026沖縄」を開催する。中高生による全国情報教育コンテストやアイデアポスター、ロボットコンテストの発表のほか、ロボット操縦やプログラミングなどの体験プログラムも実施する。",
+    "categories": [
+      "ICT / GIGA",
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-23-c3bc53bbf7b3ba4e",
+    "title": "結果の概要-令和7年度子供の学習費調査",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00003.html",
+    "publishedAt": "2026-12-23T08:00:00.000Z",
+    "collectedAt": "2026-12-23T17:28:49.023Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-23-287e1d28bfaef0c8",
+    "title": "内田洋行、1月に仙台と京都で教育ICTイベントを開催　生成AI活用や校務DXの先進事例を紹介",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319880/",
+    "publishedAt": "2026-12-23T07:49:00.000Z",
+    "collectedAt": "2026-12-23T17:28:49.023Z",
+    "summary": "株式会社内田洋行は2027年1月、教育委員会・学校関係者を対象とした2つの無料イベントを仙台と京都で開催する。学校現場の校務DX推進や生成AIの適切な利活用、GIGAスクール構想のさらなる進展に向け…",
+    "categories": [
+      "ICT / GIGA",
+      "政策・制度",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-23-455031f1f1149ac0",
+    "title": "小中学生の運動「週0分」増加、体力合計点は低下…スポーツ庁調査",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/23/88779.html",
+    "publishedAt": "2026-12-23T07:45:03.000Z",
+    "collectedAt": "2026-12-23T17:28:49.023Z",
+    "summary": "スポーツ庁は2026年12月22日、2026年度（令和8年度）「全国体力・運動能力、運動習慣等調査」の結果を公表した。小学校5年生と中学校2年生の体力合計点は、小学校男子を除く男女で前年度を下回った。体育の授業以外の運動時間が0分の割合は、小学校男子を除き増加した。",
+    "categories": [
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-23-d3a9fc2b368107ae",
+    "title": "高校改革、来年度1500校を支援　交付金は見送り、文科省",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319876/",
+    "publishedAt": "2026-12-23T07:10:00.000Z",
+    "collectedAt": "2026-12-23T17:28:49.023Z",
+    "summary": "関芳弘・文部科学相は22日、令和9年度予算案を巡り、片山さつき財務相と折衝し、全国の高校など約1500校の教育改革を支援する新規事業に1004億円を計上することで合意した。文科省が9年度からの創設を…",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-23-e31cc154901069af",
+    "title": "「主務教諭」設置済みは3自治体　人事行政状況調査（4）",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319873/",
+    "publishedAt": "2026-12-23T05:29:00.000Z",
+    "collectedAt": "2026-12-23T17:28:49.023Z",
+    "summary": "学校教育法の改正で、主幹教諭と教諭の間の職として新たに制度化した「主務教諭」は、今年10月1日時点で3都県市が置いていた。今回の調査で来年4月1日までに新設予定と答えたのは6自治体で、時期未定を含め…",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-23-53cf2c8e11a0c592",
+    "title": "採用1年以内の退職者過去最多　精神疾患が理由は10年前の4倍以上　人事行政状況調査（3）",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319870/",
+    "publishedAt": "2026-12-23T05:28:00.000Z",
+    "collectedAt": "2026-12-23T17:28:49.023Z",
+    "summary": "令和7年度に新規採用された公立学校教員のうち916人が1年間を待たずに退職していたことが文科省の調査で分かった。採用後1年以内の退職者数は過去最多。約3割は精神疾患が理由で、その数は10年前から4倍…",
+    "categories": [
+      "政策・制度",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-23-86c1c5fb044bfab0",
+    "title": "性暴力での懲戒処分等も過去最多　文科省人事行政状況調査（2）",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319867/",
+    "publishedAt": "2026-12-23T05:26:00.000Z",
+    "collectedAt": "2026-12-23T17:28:49.023Z",
+    "summary": "文科省が21日に公表した令和7年度公立学校教職員の人事行政状況調査では、性犯罪・性暴力で懲戒処分された教員は321人で、過去最多となったことが分かった。このうちの7割は児童・生徒等に対するものだった…",
+    "categories": [
+      "政策・制度",
+      "研究・エビデンス",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-23-2e6698487f9c66a6",
+    "title": "デジタルな形態を含む教科書の発行・採択等の指針に関する検討会議・第7回議事録",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/206/gijiroku/mext_00003.html",
+    "publishedAt": "2026-12-23T05:00:00.000Z",
+    "collectedAt": "2026-12-23T17:28:49.023Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-23-b0a53bbde42418c9",
+    "title": "プロとしてICT支援員のあるべき姿とは…Teacher’s［Shift］",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/23/88774.html",
+    "publishedAt": "2026-12-23T03:45:03.000Z",
+    "collectedAt": "2026-12-23T17:28:49.023Z",
+    "summary": "TDXラジオは2026年12月14日と12月21日、「Teacher’s ［Shift］～新しい学びと先生の働き方改革～」のFile.297とFile.298を公開した。ゲストに東京学芸大学（かんがえる代表）の五十嵐晶子先生を迎え、ICT支援員のあるべき姿について迫る。",
+    "categories": [
+      "ICT / GIGA",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-23-bc7c64ab03913bdf",
+    "title": "東京都市大、就職率98.7％…1位はHonda【大学就職先2026】",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/23/88773.html",
+    "publishedAt": "2026-12-23T03:15:03.000Z",
+    "collectedAt": "2026-12-23T17:28:49.023Z",
+    "summary": "東京都市大学が公表した2025年度卒業者の進路状況によると、卒業生（学部）1,722人のうち就職希望者は1,165人で、就職率98.7％だった。就職先（学部・研究科）は本田技研工業（Honda）、日本電気（NEC）、横浜市役所、大成建設、清水建設、東京都庁、東京電力、キヤノンなどが上位に続いた。",
+    "categories": [
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-23-215352636785f876",
+    "title": "牛乳パックで人工衛星づくり、茨木で小3-6対象…12/24募集開始",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/23/88771.html",
+    "publishedAt": "2026-12-23T02:15:02.000Z",
+    "collectedAt": "2026-12-23T17:28:49.023Z",
+    "summary": "茨木市観光協会と神戸デジタル・ラボの宇宙教育事業「未来の宇宙リーダーズ」は2027年2月21日と3月6日、大阪府茨木市の「おにクル」で、小学3～6年生向けの探究型教育プログラム「未来の宇宙リーダーズ in 茨木」を開催する。定員は各回30人程度、参加費は1,800円。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
     "id": "resemom-2026-12-23-4cff261d59e1d3a9",
     "title": "星野リゾートOMO、全国10施設で「街ナカ受験応援サポート」",
     "sourceId": "resemom",
