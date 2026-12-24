@@ -1,5 +1,185 @@
 [
   {
+    "id": "resemom-2026-12-24-d9b885f1d2e8d616",
+    "title": "駿台、英語で哲学する塾「クエリオ」2027年4月開校",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/24/88800.html",
+    "publishedAt": "2026-12-24T09:45:02.000Z",
+    "collectedAt": "2026-12-24T17:23:29.601Z",
+    "summary": "駿台教育センターは2027年4月、高校生をおもな対象に、現代哲学の手法を用いてオールイングリッシュで対話・議論を行う「英語で哲学する塾 クエリオ」を東京・御茶ノ水に開校する。校長にはスタンフォード大学オンラインハイスクール校長の星友啓氏が就任し、カリキュラム・授業を全面的に監修する。",
+    "categories": [
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "chukyo-2026-12-24-40fd3cb6326ac76a",
+    "title": "次期学習指導要領等の在り方及びその実現を支える方策等について（答申）を掲載しました",
+    "sourceId": "chukyo",
+    "sourceName": "中央教育審議会",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/toushin/1420275_00019.htm",
+    "publishedAt": "2026-12-24T09:00:00.000Z",
+    "collectedAt": "2026-12-24T17:23:29.601Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-24-2775e32506f7c2a4",
+    "title": "国立の教員養成大学・学部及び国私立の教職大学院の就職状況等を調査しました（令和8年3月卒業者及び修了者）",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/a_menu/koutou/kyoushoku/kyoushoku/1413296_00014.htm",
+    "publishedAt": "2026-12-24T08:00:00.000Z",
+    "collectedAt": "2026-12-24T17:23:29.601Z",
+    "categories": [
+      "教員・働き方"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "chukyo-2026-12-24-7e7264d070da0458",
+    "title": "多様な専門性を有する質の高い教職員集団の形成を加速するための方策について～ともに「学び続ける教師」を中核に、多様な「強み専門性」を持つ教職員集団への転換を図る～（答申）",
+    "sourceId": "chukyo",
+    "sourceName": "中央教育審議会",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/002/houkoku/1360150_00012.htm",
+    "publishedAt": "2026-12-24T08:00:00.000Z",
+    "collectedAt": "2026-12-24T17:23:29.601Z",
+    "categories": [
+      "政策・制度",
+      "教員・働き方"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-24-30b90dd4dc87e7d5",
+    "title": "次期学習指導要領、教員養成改革で答申　中教審総会",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319899/",
+    "publishedAt": "2026-12-24T07:37:00.000Z",
+    "collectedAt": "2026-12-24T17:23:29.601Z",
+    "summary": "中央教育審議会は24日に総会を開き、次期学習指導要領の在り方と教員の養成や免許制度改革について、関芳弘・文部科学大臣に答申した。次期学習指導要領では、学校の裁量で教科ごとの授業時数を増減できる制度の…",
+    "categories": [
+      "政策・制度",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-24-2e7c334f8909a1cf",
+    "title": "情報教育のために国語・算数削る、国の考えは　SNSで誤解が拡散も",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319903/",
+    "publishedAt": "2026-12-24T07:22:00.000Z",
+    "collectedAt": "2026-12-24T17:23:29.601Z",
+    "summary": "中央教育審議会は24日、学習指導要領改訂に向けた答申をまとめた。国語や算数などの時数を薄く削り、その分を情報教育に充てる方針だ。これに対しSNSなどでは誤解に基づく反対論がある。国の狙いは何か、読み…",
+    "categories": [
+      "ICT / GIGA",
+      "政策・制度"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-24-2af110deb7058e05",
+    "title": "【小学校受験】カトリック7校が参加、合同説明会2/7横浜…予約不要",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/24/88795.html",
+    "publishedAt": "2026-12-24T06:15:03.000Z",
+    "collectedAt": "2026-12-24T17:23:29.601Z",
+    "summary": "カリタス小学校や聖マリア小学校など7校が参加する「第13回横浜教区カトリック小学校合同説明会」が2027年2月7日、横浜市のカトリック山手教会聖堂で開催される。カトリック横浜司教区の梅村昌弘司教による講話と、校長によるパネルディスカッションを行う。事前予約は不要。個別相談は実施しない。",
+    "categories": [
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "chukyo-2026-12-24-01867833b586621d",
+    "title": "中央教育審議会大学分科会質向上・質保証システム部会（第13回）の議事録を掲載しました",
+    "sourceId": "chukyo",
+    "sourceName": "中央教育審議会",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo4/055/giji_list/1422801_00033.html",
+    "publishedAt": "2026-12-24T05:43:00.000Z",
+    "collectedAt": "2026-12-24T17:23:29.601Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-24-42f3d606ffde26ee",
+    "title": "15年間の学習費、公立634万円・私立2,249万円…文科省調査",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/24/88793.html",
+    "publishedAt": "2026-12-24T04:15:02.000Z",
+    "collectedAt": "2026-12-24T17:23:29.601Z",
+    "summary": "文部科学省は2026年12月23日、2025年度（令和7年度）子供の学習費調査の結果を公表した。公立・私立の幼稚園から高等学校（全日制）までの1年間・子供1人あたりの学習費総額は、公立幼稚園が18万9,323円、私立幼稚園が39万8,051円、私立小学校が203万9,850円などとなった。",
+    "categories": [
+      "政策・制度",
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-24-2dc3c67ef46be182",
+    "title": "公立小の学習費、年38万円超　全て公立で15年間634万円に　文科省学習費調査",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319895/",
+    "publishedAt": "2026-12-24T03:59:00.000Z",
+    "collectedAt": "2026-12-24T17:23:29.601Z",
+    "summary": "文科省は23日、令和7年度「子供の学習費調査」の結果を公表した。保護者が子どもの教育に支出した年間費用は、公立高校を除き、前回の5年度調査より増えていた。 　調査は全国1600校の幼稚園、小・中学校…",
+    "categories": [
+      "政策・制度",
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "resemom-2026-12-24-a3e2bc3a35a3df3c",
+    "title": "全国高等学校バスケットボール選手権、男女120校出場",
+    "sourceId": "resemom",
+    "sourceName": "リセマム",
+    "sourceUrl": "https://resemom.jp/article/2026/12/24/88791.html",
+    "publishedAt": "2026-12-24T03:15:04.000Z",
+    "collectedAt": "2026-12-24T17:23:29.601Z",
+    "summary": "「SoftBank ウインターカップ2026 令和8年度 第79回全国高等学校バスケットボール選手権大会」は、2026年12月23日に開幕した。東京体育館と京王アリーナTOKYOを会場に、男女各60チームによるトーナメント優勝戦が12月29日まで行われる。",
+    "categories": [
+      "その他"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-24-fce3512305bfbe88",
+    "title": "今後の学校における医療的ケアの在り方に関する有識者会議（第3回）の開催について",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/213/1418128_00003.html",
+    "publishedAt": "2026-12-24T01:58:00.000Z",
+    "collectedAt": "2026-12-24T17:23:29.601Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  },
+  {
     "id": "nikkyo-2026-12-24-6aca4abf9add5999",
     "title": "AI使う場面、授業ごとに判断　課題の出し方や評価にも工夫を",
     "sourceId": "nikkyo",
