@@ -1,0 +1,48 @@
+[
+  {
+    "id": "nikkyo-2026-12-24-6aca4abf9add5999",
+    "title": "AI使う場面、授業ごとに判断　課題の出し方や評価にも工夫を",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319892/",
+    "publishedAt": "2026-12-24T01:07:00.000Z",
+    "collectedAt": "2026-12-24T02:08:42.240Z",
+    "summary": "文科省は23日、小・中・高校での生成AIの利用に関するガイドライン（指針）の改定素案を中央教育審議会のデジタル学習基盤特別委員会に示した。教員には、学習の目的に応じてAIを利用する場面と利用しない場…",
+    "categories": [
+      "ICT / GIGA",
+      "政策・制度",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "nikkyo-2026-12-24-c70ab8619dd81778",
+    "title": "国私立3大学が地域教員希望枠新設　三重県教委と連携",
+    "sourceId": "nikkyo",
+    "sourceName": "日本教育新聞",
+    "sourceUrl": "https://www.kyoiku-press.com/post-319889/",
+    "publishedAt": "2026-12-24T01:06:00.000Z",
+    "collectedAt": "2026-12-24T02:08:42.240Z",
+    "summary": "三重県教委と三重大学、皇學館大学、鈴鹿大学は12月18日、同県の教員を志望する高校生を対象に、令和10年度入試から「地域教員希望枠」を設ける方針を発表した。3大学で計45人を募集する。県教委によると…",
+    "categories": [
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "mext-2026-12-24-6a53761906db88cc",
+    "title": "学校安全の推進に関する有識者会議（令和8年度）第3回　配付資料",
+    "sourceId": "mext",
+    "sourceName": "文部科学省",
+    "sourceUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/047/siryo/1412213_00020.htm",
+    "publishedAt": "2026-12-24T01:00:00.000Z",
+    "collectedAt": "2026-12-24T02:08:42.240Z",
+    "categories": [
+      "政策・制度"
+    ],
+    "layer": 1,
+    "language": "ja"
+  }
+]
