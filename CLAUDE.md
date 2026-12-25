@@ -261,7 +261,7 @@ Claude に知らせる。ところが digest への書き込みは実際には B
 Cloudflare Workers の静的アセット配信(Workers Builds が GitHub main を監視して自動デプロイ)。
 設定は `wrangler.jsonc`。2026-08-05 に Cloudflare Pages から移行した(edu-evidence ADR 0032)。
 `public/_headers` のセキュリティヘッダーは Workers でもそのまま解釈される。
-ドメイン: **news.edu-evidence.org**(edu-evidence.org のサブドメイン、CNAME)。
+ドメイン: **news.edu-evidence.org**(edu-evidence.org のサブドメイン。Workers のカスタムドメイン)。
 メール: Cloudflare Email Routing で `news@edu-evidence.org` を運営専用の Gmail に転送。
 
 **Cloudflare のメールアドレス難読化は Workers では効かない**。Pages 配信時は `mailto:`
