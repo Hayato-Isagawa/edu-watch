@@ -37,7 +37,7 @@ npm run test:hooks         # .claude/hooks/ の回帰テスト(下限つき)
 - workflow は、壊れても job が緑のまま、通知・purge・検査だけが消えるものが多い。変える前に、対応する `scripts/__tests__/*.test.mjs` のコメントを読む(何を固定しているか、素通りする形は何かが書いてある)
 - workflow のテストの多くは、`run:` をワークフローから取り出して走らせる。数値や条件をテストに書き写さない(例外は各テストのコメントにある)
 - `ci-summary.yml` を変えるときは、`run:` は `scripts/__tests__/fixtures/ci-summary/notify-run.sh` を、それ以外(`workflows:` の列挙を含む)はテストの期待値を、コピーで直す
-- workflow の権限・`id`・`if:`・`continue-on-error` などは、字面でなく、共通部分 `scripts/__tests__/workflow-yaml.mjs` でパースした結果で見る(`ambiguousYaml` は 2026-11 に姉妹リポから写した)。判定を足したら、発火することを fixture で確かめる
+- workflow の権限・`id`・`if:`・`continue-on-error` などの判定を足すときは、字面でなく、共通部分 `scripts/__tests__/workflow-yaml.mjs` でパースした結果で見る(`ambiguousYaml` は 2026-11 に姉妹リポから写した)。足した判定は、発火することを fixture で確かめる。例外は Dependabot の自動マージの job の `if:` で、パースすると zizmor の抑止コメントが見えなくなるので、行ごと固定したままにする
 - `node --test` の口は、`assert-test-files.mjs` と `assert-test-results.mjs` を通す。通さないと、0 件・空・全件 skip でも緑になる
 - `AUTO_COLLECT_PAT` は、リポジトリの secret でなく、`main` だけに絞った environment `auto-collect` の secret に置く(ADR 0090)
 - `test:workflows` にテストを足したら、`package.json` の下限も上げる(実測ちょうど)。テストを足す PR が並ぶと、PR の CI は緑のまま、マージ後の `main` が赤になることがある。その間に止まった PR は、下限を直しても自動では戻らない。直し方は ADR 0083
@@ -72,11 +72,11 @@ Sprint 1〜4(基盤構築・RSS 自動収集パイプライン・フロント実
 
 **Bash での digest の書き換えは、止まらない。事後に知らされるだけ(ADR 0084)。**
 
-- 保護値(`title` / `weekStart` / `weekEnd` / `publishedAt` / 記事 id の並び / URL)と公開済みの号の `updatedAt` は、Edit / Write では `pre-edit-frontmatter-immutable.cjs` が確認を出す。Bash では `bash-frontmatter-guard.cjs` が事後に知らせる
-- 数値・URL の変化は Claude にだけ知らされる
+- 保護値(`title` / `weekStart` / `weekEnd` / `publishedAt` / 記事 id の並び / URL)と公開済みの号の `updatedAt` は、Edit / Write では `pre-edit-frontmatter-immutable.cjs` が確認を出す。Bash では `bash-frontmatter-guard.cjs` が事後に Claude とユーザーの両方に知らせる
+- それ以外の数値・URL の変化は Claude にだけ知らされる。Write で変えたときは、どこにも知らされない
 - `run_in_background` の Bash では照合が空振りし、その変化は以後どこにも出ない。同じ Bash の中で作った worktree の号の書き換えも出ない
-- 並列の tool call・別セッション・git の切り替えによる変化も、その Bash の変化として出る(安全側の誤報)
-- Edit 側の 2 本(`pre-edit-frontmatter-immutable.cjs` と `post-edit-roundtrip-spot-check.cjs`)は触らない。ユーザー環境のディスパッチャが sha256 で固定している。定義は `bash-frontmatter-guard.cjs` に複製してある
+- 並列の tool call・別セッション・git の切り替えによる変化も、その Bash の変化として出る(安全側の誤報)。ただし、origin/main と同じ中身になった号で出るのは、保護値の差だけ
+- Edit 側の 2 本(`pre-edit-frontmatter-immutable.cjs` と `post-edit-roundtrip-spot-check.cjs`)は触らない。ユーザー環境のディスパッチャが sha256 で固定している。定義は `bash-frontmatter-guard.cjs` に複製してある。こちらも固定されていて、変えると、固定し直すまで、ディスパッチャ経由の Bash の照合が走らない
 
 ## ビジュアルリグレッションテスト(VRT)
 
@@ -87,7 +87,7 @@ Sprint 1〜4(基盤構築・RSS 自動収集パイプライン・フロント実
 - ベースラインの PNG はコミットしない
 - テンプレートを足したら、`vrt/targets.mjs` に代表 URL を 1 行足す。`/changelog` は入れない(理由は同ファイルの冒頭)
 - ベースラインは「main のコード × PR のコンテンツ」で撮る。コンテンツ側の値の**描画幅**をわざと変えるときは、Actions から VRT を `workflow_dispatch` で `neutral: false` にして手動実行する
-- 閾値を緩めない・リトライを入れない(ADR 0068)
+- 閾値を緩めない(ADR 0068)・リトライを入れない(理由は `playwright.vrt.config.ts`)
 - `vrt/pages.spec.ts` に、`toHaveScreenshot` の引数の上書き・実行時の `test.skip`・`emulateMedia` を足さず、`shotOptions` の import 元も差し替えない。比較が効かなくなっても、検査は赤にならない(理由は同ファイルの冒頭)
 
 ## ホスティング

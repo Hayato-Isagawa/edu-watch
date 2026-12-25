@@ -295,7 +295,7 @@ edu-evidence と完全に揃える。共通運用・共通デプロイ・共通�
 | 用途 | 選定 |
 |---|---|
 | ホスティング | Cloudflare Workers(静的アセット配信) |
-| ドメイン | news.edu-evidence.org(CNAME) |
+| ドメイン | news.edu-evidence.org(Workers のカスタムドメイン) |
 | CI/CD | GitHub Actions(自動収集 + デプロイ) |
 | データストア(MVP) | リポジトリ内 JSON(src/data/articles/*.json)|
 | データストア(Phase 2+) | Cloudflare D1 または KV(判断保留) |
