@@ -165,8 +165,8 @@ function listPageTemplates(dir) {
 const templates = listPageTemplates(path.join(ROOT, "src/pages"));
 
 test("撮影対象が 12 件ある", () => {
-  // 下限(>=)ではなく固定。増やしたときにも赤にすることで、`CLAUDE.md` に書いた
-  // 撮影件数を一緒に直す機会を作る。
+  // 下限(>=)ではなく固定。増やしたときにも赤にすることで、撮影件数が
+  // 変わったことに気づく機会を作る。
   assert.equal(targets.length, 12);
 });
 
