@@ -72,8 +72,13 @@ Sprint 1〜4(基盤構築・RSS 自動収集パイプライン・フロント実
 
 **Bash での digest の書き換えは、止まらない。事後に知らされるだけ(ADR 0084)。**
 
-- 保護値(`title` / `weekStart` / `weekEnd` / `publishedAt` / 記事 id の並び / URL)と公開済みの号の `updatedAt` は、Edit / Write では `pre-edit-frontmatter-immutable.cjs` が確認を出す。Bash では `bash-frontmatter-guard.cjs` が事後に Claude とユーザーの両方に知らせる
-- それ以外の数値・URL の変化は Claude にだけ知らされる。Write で変えたときは、どこにも知らされない
+| 変化 | Edit | Write | Bash |
+|---|---|---|---|
+| 保護値(`title` / `weekStart` / `weekEnd` / `publishedAt` / 記事 id の並び / frontmatter の URL) | 確認が出る | 確認が出る | 事後に Claude とユーザーに出る |
+| 公開済みの号を変えたのに、`updatedAt` を更新していない・値が誤っている(ADR 0071) | 確認が出る | 確認が出る | 事後に Claude とユーザーに出る |
+| 本文の URL | 確認が出る | どこにも出ない | 事後に Claude にだけ出る |
+| そのほかの 2 桁以上の数値 | 事後に Claude にだけ出る | どこにも出ない | 事後に Claude にだけ出る |
+
 - `run_in_background` の Bash では照合が空振りし、その変化は以後どこにも出ない。同じ Bash の中で作った worktree の号の書き換えも出ない
 - 並列の tool call・別セッション・git の切り替えによる変化も、その Bash の変化として出る(安全側の誤報)。ただし、origin/main と同じ中身になった号で出るのは、保護値の差だけ
 - Edit 側の 2 本(`pre-edit-frontmatter-immutable.cjs` と `post-edit-roundtrip-spot-check.cjs`)は触らない。ユーザー環境のディスパッチャが sha256 で固定している。定義は `bash-frontmatter-guard.cjs` に複製してある。こちらも固定されていて、変えると、固定し直すまで、ディスパッチャ経由の Bash の照合が走らない
