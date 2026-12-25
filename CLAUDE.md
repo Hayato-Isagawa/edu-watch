@@ -30,7 +30,7 @@ npm run test:workflows     # workflow の判定・配線、VRT の配線、diges
 npm run test:hooks         # .claude/hooks/ の回帰テスト(下限つき)
 ```
 
-**Node の版を上げるときは、先に [`docs/node-upgrade.md`](docs/node-upgrade.md) を読む。** Cloudflare のビルドの版は `.tool-versions` では決まらず、ビルド変数 `NODE_VERSION` で決まる。順序を誤ると本番のビルドが落ちうる。版上げの途中には、手で `main` に入れない期間がある(ほかの PR も同じ。期間は同じ文書)。
+**Node の版、`package.json` の `packageManager`、Workers Builds の設定(ビルド変数・Worker Previews への切り替え)を変えるときは、先に [`docs/node-upgrade.md`](docs/node-upgrade.md) を読む。** Cloudflare のビルドの版は `.tool-versions` では決まらず、ビルド変数 `NODE_VERSION` で決まる。順序を誤ると本番のビルドが落ちうる。版上げの途中には、手で `main` に入れない期間がある(ほかの PR も同じ。期間は同じ文書)。
 
 ### workflow・検査・テストを変えるとき
 
