@@ -1,5 +1,67 @@
 [
   {
+    "id": "kkn-2026-12-24-16d02efb40f6e2d9",
+    "title": "『東大教授が教えるAI時代の勉強法　高校生の未来をひらく最強の学び方』山内祐平／著",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/post_library/261214_7i",
+    "publishedAt": "2026-12-24T22:00:47.000Z",
+    "collectedAt": "2026-12-25T02:03:06.243Z",
+    "summary": "AIをどう使い役立てるのか 生成AIについて｢どう使えば思考力を鍛えられるか｣｢どこから思考の丸投げになってしまうのか｣という問いに正面から向き合い、高校生に向けて平易に解説する。 具体的なテクニックの前に｢学びやAIっ […]",
+    "categories": [
+      "ICT / GIGA"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-24-258ebaccfa7e8097",
+    "title": "生成AIは「道具」か「相談相手」か――生成AIへの依存傾向を測る日本語版尺度を開発〜関西大などの国際研究チーム",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261225o04",
+    "publishedAt": "2026-12-24T22:00:35.000Z",
+    "collectedAt": "2026-12-25T02:03:06.243Z",
+    "summary": "関西大学総合情報学部の古谷嘉一郎教授、北海学園大学経営学部の田中勝則教授らは、カタールのハマド・ビン・ハリファ大学および英国のボーンマス大学との国際共同研究により、対話型生成AIへの依存傾向を測定する心理尺度の日本語版を […]",
+    "categories": [
+      "ICT / GIGA",
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-24-6928fa225f756884",
+    "title": "NISTEP、未来の暮らしや社会を問う作品公募「NISTEP FUTURE(S) 2050 AWARD」を実施",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261225o01",
+    "publishedAt": "2026-12-24T22:00:03.000Z",
+    "collectedAt": "2026-12-25T02:03:06.243Z",
+    "summary": "科学技術・学術政策研究所（NISTEP）は、第12回科学技術予測調査を手がかりに、未来の暮らしや社会を表した作品および調査の新たな見方・見せ方の提案を募集するアワード「NISTEP FUTURE 2050 AWARD:  […]",
+    "categories": [
+      "研究・エビデンス"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
+    "id": "kkn-2026-12-24-61046d9347a951cf",
+    "title": "高校家庭科教員向けにボードゲーム型キャリア教育教材の体験会を神奈川・三重で開催〜イー・ラーニング研究所",
+    "sourceId": "kkn",
+    "sourceName": "教育家庭新聞",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261225o02",
+    "publishedAt": "2026-12-24T22:00:01.000Z",
+    "collectedAt": "2026-12-25T02:03:06.243Z",
+    "summary": "イー・ラーニング研究所は12月3日に神奈川県、12月4日に三重県の高等学校家庭科教員を対象とした体験会を実施した。体験会ではキャリア教育用ボードゲーム教材「子ども未来キャリア」が使用された。      […]",
+    "categories": [
+      "研究・エビデンス",
+      "教員・働き方"
+    ],
+    "layer": 2,
+    "language": "ja"
+  },
+  {
     "id": "resemom-2026-12-24-d9b885f1d2e8d616",
     "title": "駿台、英語で哲学する塾「クエリオ」2027年4月開校",
     "sourceId": "resemom",
