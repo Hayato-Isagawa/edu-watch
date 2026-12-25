@@ -79,6 +79,7 @@ Sprint 1〜4(基盤構築・RSS 自動収集パイプライン・フロント実
 | 本文の URL | 確認が出る | どこにも出ない | 事後に Claude にだけ出る |
 | そのほかの 2 桁以上の数値 | 事後に Claude にだけ出る | どこにも出ない | 事後に Claude にだけ出る |
 
+- 表の「本文の URL」と「数値」は、変わった範囲の文字の並びから拾う近似で、書き換え方によってはどこにも出ない(例: Edit で「35 件」の「5 件」だけを「6 件」に変える)
 - `run_in_background` の Bash では照合が空振りし、その変化は以後どこにも出ない。同じ Bash の中で作った worktree の号の書き換えも出ない
 - 並列の tool call・別セッション・git の切り替えによる変化も、その Bash の変化として出る(安全側の誤報)。ただし、origin/main と同じ中身になった号で出るのは、保護値の差だけ
 - Edit 側の 2 本(`pre-edit-frontmatter-immutable.cjs` と `post-edit-roundtrip-spot-check.cjs`)は触らない。ユーザー環境のディスパッチャが sha256 で固定している。定義は `bash-frontmatter-guard.cjs` に複製してある。こちらも固定されていて、変えると、固定し直すまで、ディスパッチャ経由の Bash の照合が走らない
