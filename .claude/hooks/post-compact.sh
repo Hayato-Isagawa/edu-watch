@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Claude Code PostCompact hook — fires after context compaction.
-# Reminds the assistant to re-read the living checkpoint file so that
-# file-backed state is reloaded into fresh context.
+# Prints a reminder to re-read the living checkpoint file. After an automatic
+# compaction the output does not reach the assistant, so do not rely on it.
 
 set -euo pipefail
 

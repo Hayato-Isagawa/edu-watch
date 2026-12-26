@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Claude Code PreCompact hook — dumps session state before context compaction.
-# Output appears in the conversation right before the summarizer runs, so
-# critical state survives the summarization.
+# Output is passed to the summarizer as instructions, so critical state
+# survives the summarization.
 
 set -euo pipefail
 
