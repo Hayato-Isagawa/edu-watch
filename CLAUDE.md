@@ -118,4 +118,4 @@ Claude Code とのセッションは context 圧縮 / `/clear` / セッション
 - **現在のセッションの作業状態** → `.claude/state/active.md`(生きたチェックポイント、git 追跡外)
 - **運用方針の全体** → [`docs/context-management.md`](docs/context-management.md)
 
-圧縮の前に `.claude/hooks/pre-compact.sh` が active.md の先頭を要約への指示として渡す。圧縮の後の `post-compact.sh` の出力は Claude に届かないので、圧縮の後は自分で active.md の先頭の「直近の状態」を読む。
+圧縮の前に `.claude/hooks/pre-compact.sh` が active.md の先頭を要約への指示として渡す。圧縮の後の `post-compact.sh` の出力は、自動の圧縮では Claude に届かない。圧縮の後は、自動でも手動でも、自分で active.md の先頭の「直近の状態」を読む。

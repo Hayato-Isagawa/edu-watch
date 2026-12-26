@@ -286,7 +286,7 @@ ADR の決定は **不変** が原則。決定が覆ったら新規 ADR を起�
 
 ### 圧縮直前の準備
 
-`.claude/hooks/pre-compact.sh` が以下を会話に dump する:
+`.claude/hooks/pre-compact.sh` が以下を要約への指示として渡す:
 
 - `.claude/state/active.md` の内容
 - git の uncommitted / staged / untracked ファイル一覧
@@ -294,7 +294,7 @@ ADR の決定は **不変** が原則。決定が覆ったら新規 ADR を起�
 
 ### 圧縮直後の復元
 
-`.claude/hooks/post-compact.sh` が「active.md を読み直せ」というリマインダーを出す。
+`.claude/hooks/post-compact.sh` が「active.md を読み直せ」というリマインダーを出す。自動の圧縮ではこの出力は Claude に届かないので、圧縮の後は自分で active.md を読む。
 
 ## edu-watch 固有の運用ポイント
 
