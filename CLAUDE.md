@@ -25,6 +25,8 @@ npm run lint               # oxlint(correctness ルール。warning でも止め
 npm run format             # oxfmt で整形(.ts/.js/.json 等。.astro / .md / .yml / .css / .html / wrangler.jsonc / src/data/articles は対象外。ADR 0069)
 npm run format:check       # 同上の差分検査(CI はこちら)
 npm run check              # Astro 型チェック
+npm run check:all          # 手元用の一括実行。build・E2E・VRT は含まない
+npm run test:e2e           # Playwright E2E テスト(先に build が要る)
 npm run vrt                # ビジュアルリグレッションテスト(現 dist を撮影・比較。権威ある比較は CI、後述)
 npm run test:workflows     # workflow の判定・配線、VRT の配線、digest の中身検査、収集時の重複排除などの回帰テスト(下限つき・check:all に含む)
 npm run test:hooks         # .claude/hooks/ の回帰テスト(下限つき)
@@ -69,6 +71,7 @@ Sprint 1〜4(基盤構築・RSS 自動収集パイプライン・フロント実
 - タイトル改変なし(引用は原文のまま)
 - 日次記事に編集者の意見は加えない
 - 週次ダイジェストに限り論点整理を付与
+- **週次ダイジェストを作る・直すときは、先に [`docs/digest-workflow.md`](docs/digest-workflow.md) を読む。** 論点と本文は編集者が書き、Claude は事実の調査と清書をする。PR の前に通すゲートも同じ文書にある
 
 **Bash での digest の書き換えは、止まらない。事後に知らされるだけ(ADR 0084)。**
 
@@ -115,4 +118,4 @@ Claude Code とのセッションは context 圧縮 / `/clear` / セッション
 - **現在のセッションの作業状態** → `.claude/state/active.md`(生きたチェックポイント、git 追跡外)
 - **運用方針の全体** → [`docs/context-management.md`](docs/context-management.md)
 
-`.claude/hooks/pre-compact.sh` と `post-compact.sh` が圧縮時に active.md を dump / 再読込リマインダーを出すよう登録されている(`.claude/settings.json`)。
+圧縮の前に `.claude/hooks/pre-compact.sh` が active.md の先頭を要約への指示として渡す。圧縮の後の `post-compact.sh` の出力は Claude に届かないので、圧縮の後は自分で active.md の先頭の「直近の状態」を読む。
