@@ -12,6 +12,9 @@
 //
 // そこで実行結果そのものを検査する。TAP の集計行を読み、
 // pass が下限を割るか、skip / todo が 1 件でもあれば落とす。
+// 時間切れのテストは `# fail` に入らず `# cancelled` に入るので、別に見る。
+// `describe` の中の `after` の失敗は、集計のどの行にも入らず終了コードにだけ出るので、終了コードも見る。
+// テストの出力も `# ` の付いた行になって集計より前に出るので、集計行は最後の一致を読む。
 //
 // `--exact` を付けると、pass が下限より多くても落とす。下限を「実測ちょうど」で持つ口で、
 // テストを足す PR が並んで下限の書き換えが squash で消えたとき、気づけるようにするため(#949)。
@@ -59,22 +62,31 @@ function main() {
   }
 
   const count = (label) => {
-    const m = (res.stdout ?? "").match(new RegExp(`^# ${label} (\\d+)$`, "m"));
+    const m = [
+      ...(res.stdout ?? "").matchAll(new RegExp(`^# ${label} (\\d+)$`, "gm")),
+    ].at(-1);
     return m ? Number(m[1]) : null;
   };
 
   const pass = count("pass");
   const fail = count("fail");
+  const cancelled = count("cancelled");
   const skipped = count("skipped");
   const todo = count("todo");
 
-  if (pass === null || fail === null) {
+  if (pass === null || fail === null || cancelled === null) {
     console.error("[assert-test-results] TAP の集計行を読めませんでした。");
     return 1;
   }
 
   const problems = [];
   if (fail > 0) problems.push(`${fail} 件が失敗`);
+  if (cancelled > 0)
+    problems.push(`${cancelled} 件が時間切れなどで打ち切られた`);
+  if (res.status !== 0 && fail === 0 && cancelled === 0)
+    problems.push(
+      `集計に出ない失敗で node --test が終了コード ${res.status} で終わった`
+    );
   if (pass < minPass)
     problems.push(`pass ${pass} 件が下限 ${minPass} を下回る`);
   if (exact && pass > minPass)
