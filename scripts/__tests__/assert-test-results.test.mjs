@@ -22,8 +22,8 @@ after(() => {
   for (const dir of dirs) fs.rmSync(dir, { recursive: true, force: true });
 });
 
-/** pass するテストを `n` 件持つファイルを一時ディレクトリに置き、その glob を返す。 */
-function fixture(n) {
+/** pass するテストを `n` 件(と `extra`)持つファイルを一時ディレクトリに置き、その glob を返す。 */
+function fixture(n, extra = "") {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "assert-results-"));
   dirs.push(dir);
   const body = Array.from(
@@ -32,7 +32,7 @@ function fixture(n) {
   ).join("\n");
   fs.writeFileSync(
     path.join(dir, "a.test.mjs"),
-    `import test from "node:test";\n${body}\n`
+    `import test, { before, describe } from "node:test";\nimport assert from "node:assert/strict";\n${body}\n${extra}\n`
   );
   return path.join(dir, "*.test.mjs");
 }
@@ -68,6 +68,32 @@ test("--exact: pass が下限を下回っても落とす", () => {
 test("--exact なしは、pass が下限より多くても通す(test:hooks の境界値の下限)", () => {
   const r = run(["1", fixture(2)]);
   assert.equal(r.status, 0, r.stderr);
+});
+
+// 時間切れのテストは `# fail` でなく `# cancelled` に数えられ、pass は下限を満たしたままになる。
+// `before` が時間切れになると、その describe のテストがまとめて `# cancelled` になる。
+test("時間切れで打ち切られたテストがあると、pass が下限を満たしていても落とす", () => {
+  const slow = "() => new Promise((r) => setTimeout(r, 2000))";
+  const timedOut = run([
+    "1",
+    fixture(1, `test("slow", { timeout: 20 }, ${slow});`),
+  ]);
+  assert.equal(timedOut.status, 1, timedOut.stderr);
+  assert.match(timedOut.stderr, /\] 1 件が時間切れなどで打ち切られた$/m);
+
+  const hook = run([
+    "1",
+    fixture(
+      1,
+      `describe("s", () => {
+  before(${slow}, { timeout: 20 });
+  test("a", () => { assert.equal(1 + 1, 2); });
+  test("b", () => { assert.equal(1 + 1, 2); });
+});`
+    ),
+  ]);
+  assert.equal(hook.status, 1, hook.stderr);
+  assert.match(hook.stderr, /\] 2 件が時間切れなどで打ち切られた$/m);
 });
 
 test("test:workflows は --exact で、test:hooks は付けずに判定器を通す", () => {
