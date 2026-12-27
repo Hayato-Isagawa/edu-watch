@@ -32,7 +32,7 @@ function fixture(n, extra = "") {
   ).join("\n");
   fs.writeFileSync(
     path.join(dir, "a.test.mjs"),
-    `import test, { before, describe } from "node:test";\nimport assert from "node:assert/strict";\n${body}\n${extra}\n`
+    `import test, { after, before, describe } from "node:test";\nimport assert from "node:assert/strict";\n${body}\n${extra}\n`
   );
   return path.join(dir, "*.test.mjs");
 }
@@ -94,6 +94,51 @@ test("時間切れで打ち切られたテストがあると、pass が下限を
   ]);
   assert.equal(hook.status, 1, hook.stderr);
   assert.match(hook.stderr, /\] 2 件が時間切れなどで打ち切られた$/m);
+});
+
+// `describe` の中の `after` の失敗は、`# fail` にも `# cancelled` にも数えられず、終了コードにだけ出る。
+test("describe の after が失敗していれば、集計が全部通過でも落とす", () => {
+  const r = run([
+    "1",
+    fixture(
+      1,
+      `describe("s", () => {
+  after(() => { throw new Error("after"); });
+  test("a", () => { assert.equal(1 + 1, 2); });
+});`
+    ),
+  ]);
+  assert.match(r.stdout, /^# fail 0\n# cancelled 0$/m);
+  assert.equal(r.status, 1, r.stderr);
+  assert.match(
+    r.stderr,
+    /\] 集計に出ない失敗で node --test が終了コード 1 で終わった$/m
+  );
+});
+
+// テストの出力も、TAP では `# ` の付いた行になって集計より前に出る。
+test("テストが集計行と同じ形の行を出しても、本物の集計で判定する", () => {
+  const printing = (line, rest = "") =>
+    run([
+      "1",
+      fixture(1, `test("print", () => { console.log("${line}"); });\n${rest}`),
+    ]);
+  const slow = printing(
+    "cancelled 0",
+    `test("slow", { timeout: 20 }, () => new Promise((r) => setTimeout(r, 2000)));`
+  );
+  assert.equal(slow.status, 1, slow.stderr);
+  assert.match(slow.stderr, /\] 1 件が時間切れなどで打ち切られた$/m);
+  const failed = printing(
+    "fail 0",
+    `test("ng", () => { assert.equal(1, 2); });`
+  );
+  assert.equal(failed.status, 1, failed.stderr);
+  assert.match(failed.stderr, /\] 1 件が失敗$/m);
+  for (const line of ["cancelled 1", "fail 1"]) {
+    const passed = printing(line);
+    assert.equal(passed.status, 0, `${line}: ${passed.stderr}`);
+  }
 });
 
 test("test:workflows は --exact で、test:hooks は付けずに判定器を通す", () => {
