@@ -43,7 +43,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "astro": "^7.5.1",
+    "astro": "^7.5.2",
     "cheerio": "^1.2.0",
     "isomorphic-dompurify": "^4.8.0",
     "marked": "^18.1.2",
