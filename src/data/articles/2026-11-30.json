@@ -103,7 +103,8 @@
       "政策・制度"
     ],
     "layer": 2,
-    "language": "ja"
+    "language": "ja",
+    "requiresMembership": true
   },
   {
     "id": "chukyo-2026-11-30-9699132f636cdb02",
